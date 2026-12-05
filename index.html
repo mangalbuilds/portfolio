@@ -276,6 +276,45 @@
                     </div>
                 </div>
 
+                <!-- Agentplace FlowSync -->
+                <div class="card-minimal">
+                    <div class="card-top-header">
+                        <span class="badge-live-volt"><span class="dot-green"></span> AUTONOMOUS WORKFLOW</span>
+                        <div class="card-links-group">
+                            <a href="https://github.com/mangalbuilds/gtm-n8n-agentic-engine" target="_blank" class="card-domain-link link-github" title="FlowSync n8n Repository">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                    <h3 class="card-heading">Agentplace FlowSync — Service Intake &amp; Deduplication Engine</h3>
+                    <p class="card-subhead">Idempotent Webhook Pipeline • n8n + Supabase + Telegram</p>
+                    <p class="card-summary">Built an autonomous service-request intake and deduplication engine for Agentplace. Ingests inbound client requests, prevents duplicate ticket creation via deterministic key checks, and dispatches real-time structured alerts.</p>
+                    <div class="tags-row">
+                        <span class="tag-pill">n8n Workflows</span>
+                        <span class="tag-pill">Idempotency</span>
+                        <span class="tag-pill">Webhook Intake</span>
+                        <span class="tag-pill">Telegram Dispatch</span>
+                    </div>
+                    <button class="btn-case-study" onclick="toggleCaseStudy(this)">
+                        Read Architecture &amp; Proof <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+
+                    <div class="case-study-drawer">
+                        <p class="cs-label">01. WHY I BUILT IT</p>
+                        <p class="cs-text">High-volume service intake webhooks often fire duplicate payloads on retries, cluttering CRMs and triggering repeated notifications. FlowSync enforces strict deduplication before routing.</p>
+
+                        <p class="cs-label">02. SYSTEM ARCHITECTURE</p>
+                        <ul class="cs-bullets">
+                            <li><strong>Webhook Normalization:</strong> Validates incoming request payloads, extracts requester metadata, and normalizes priority &amp; service category.</li>
+                            <li><strong>Idempotent Deduplication:</strong> Checks incoming request signatures against stored state to block duplicate tickets and double-alerts.</li>
+                            <li><strong>Action Items Dispatcher:</strong> Automatically routes qualified tasks and meeting action items to team channels with zero manual triage.</li>
+                        </ul>
+
+                        <p class="cs-label">03. CURRENT STATUS</p>
+                        <p class="cs-text"><strong class="volt-text">&#9679; Verified System:</strong> Tested end-to-end with live n8n execution proofs and deduplication validation.</p>
+                    </div>
+                </div>
+
                 <!-- UGhar -->
                 <div class="card-minimal">
                     <div class="card-top-header">
