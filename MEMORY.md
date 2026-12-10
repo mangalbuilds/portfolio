@@ -1,8 +1,11 @@
 # MEMORY.md — current state
 
 ## As of 2026-12-10
-- Branch: `main` at `281ba86` (fast-forwarded from `portfolio-v2`). `portfolio-v2` also pushed.
+- Branch: `main` (fast-forwarded from `portfolio-v2`; `portfolio-v2` also pushed).
 - Status: **Deployed and live** at https://mangalbuilds.github.io/portfolio/
+- Agentplace FlowSync is now a **Live agent**: https://qzwlui9nixqp.run.agentplace.io
+  (4th project card, visible via "Show all"; badge `Live agent`, statusNote updated).
+- Cache-bust is `?v=4`.
 - GitHub Pages published the push in ~30s (branch-based, `main` root, `.nojekyll`).
 
 ## Compression pass (2026-12-10)
@@ -45,6 +48,6 @@ removed duplicate hero "Get in touch" CTA.
 - No console errors on the live site.
 
 ## Next step
-- Optional: future content edits go in `assets/js/data.js` (and bump `?v=3` when CSS/JS change).
+- Optional: future content edits go in `assets/js/data.js` (and bump `?v=4` when CSS/JS change).
 - Optional: commit author is `ravi@Mangals-MacBook-Air-2.local` (local identity), so GitHub
   may not link it to the profile. Set `git config user.email` for future commits if desired.

@@ -19,7 +19,8 @@
   (WhatsApp CallMeBot, Ashby, Shiprocket, RazorpayX).
 - **Automation** — webhook-driven workflows in n8n and Make.com: lead intake,
   validation, deduplication and routing.
-- **Products** — Vance AI, Prex, TrackKaro AI, Agentplace FlowSync and some
+- **Products** — Vance AI, Prex, TrackKaro AI,
+  [Agentplace FlowSync](https://qzwlui9nixqp.run.agentplace.io) and some
   experimental side projects.
 - **Local AI** — a locally hosted workspace with Ollama, Qwen, FastAPI, SQLite,
   local embeddings and approval-gated agent workflows.

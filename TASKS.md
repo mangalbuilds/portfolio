@@ -15,7 +15,8 @@
 - [x] Compression pass: 10,873→6,361 desktop, 17,170→9,845 mobile.
 - [x] Show-more projects, collapsed experience/research, collapsed background block.
 - [x] Copy de-hype pass (headings + hero), remove duplicate hero CTA.
-- [x] Bump cache-bust to `?v=3`.
+- [x] Bump cache-bust to `?v=4` (FlowSync live link).
+- [x] Mark Agentplace FlowSync as a live agent and add its public URL.
 
 - [x] Commit on `portfolio-v2` (`281ba86`).
 - [x] Fast-forward `main`, push `main` and `portfolio-v2`.

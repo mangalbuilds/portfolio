@@ -258,14 +258,15 @@ window.PORTFOLIO_DATA = (function () {
     },
     {
       name: "Agentplace FlowSync",
-      role: "Service intake & deduplication",
-      status: "Architecture case study",
-      statusType: "study",
+      role: "Automation service intake agent",
+      status: "Live agent",
+      statusType: "live",
       featured: true,
       tagline:
         "An idempotent service-request intake engine that blocks duplicate tickets before routing.",
       stack: ["n8n", "Supabase", "Telegram", "Idempotency"],
       links: [
+        { label: "Live agent", href: "https://qzwlui9nixqp.run.agentplace.io", type: "external" },
         { label: "Workflows repo", href: "https://github.com/mangalbuilds/gtm-n8n-agentic-engine", type: "github" }
       ],
       caseStudy: {
@@ -288,7 +289,7 @@ window.PORTFOLIO_DATA = (function () {
         ],
         learned:
           "Idempotency is a design constraint, not a patch you add after duplicates appear.",
-        statusNote: "Tested end-to-end; no public hosted URL. Available as an architecture case study."
+        statusNote: "Live on Agentplace; intake, deduplication and routing tested end-to-end."
       }
     },
     {
