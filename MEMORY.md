@@ -1,9 +1,9 @@
 # MEMORY.md — current state
 
 ## As of 2026-12-10
-- Branch: `portfolio-v2` (created from `main`). `main` untouched.
-- Status: Portfolio V2 built, compressed and locally verified. **Not committed, not pushed, not deployed.**
-- Awaiting user review/approval before any push or deploy.
+- Branch: `main` at `281ba86` (fast-forwarded from `portfolio-v2`). `portfolio-v2` also pushed.
+- Status: **Deployed and live** at https://mangalbuilds.github.io/portfolio/
+- GitHub Pages published the push in ~30s (branch-based, `main` root, `.nojekyll`).
 
 ## Compression pass (2026-12-10)
 Page heights (actual, CDP):
@@ -36,6 +36,15 @@ removed duplicate hero "Get in touch" CTA.
 - `python3 -m http.server 8765` serving `/Users/mangal777/Mangal` (site at `/portfolio/`).
 - Headless Chrome `--remote-debugging-port=9222 --user-data-dir=/tmp/chrome-prof`.
 
+## Post-deploy verification (live origin)
+- Hero: "Curious by nature. / Learning by building."; title correct.
+- Counts: 4 packages, 8 projects (5 hidden), 7 experience rows, 3 research cards.
+- Live npm label + 1,233 weekly downloads.
+- Desktop 6,384px, mobile 9,845px; no horizontal overflow at 1440/390.
+- All CSS/JS/images, `robots.txt`, `sitemap.xml` return 200; custom 404 works.
+- No console errors on the live site.
+
 ## Next step
-- Get user review. If approved: commit on `portfolio-v2`, open PR/merge, then push to Pages.
-- After deploy: verify live URL, OG image, and npm metrics on the real origin.
+- Optional: future content edits go in `assets/js/data.js` (and bump `?v=3` when CSS/JS change).
+- Optional: commit author is `ravi@Mangals-MacBook-Air-2.local` (local identity), so GitHub
+  may not link it to the profile. Set `git config user.email` for future commits if desired.
