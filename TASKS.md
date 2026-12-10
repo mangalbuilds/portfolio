@@ -15,8 +15,10 @@
 - [x] Compression pass: 10,873→6,361 desktop, 17,170→9,845 mobile.
 - [x] Show-more projects, collapsed experience/research, collapsed background block.
 - [x] Copy de-hype pass (headings + hero), remove duplicate hero CTA.
-- [x] Bump cache-bust to `?v=4` (FlowSync live link).
+- [x] Bump cache-bust to `?v=5` (FlowSync visibility).
 - [x] Mark Agentplace FlowSync as a live agent and add its public URL.
+- [x] Show all featured projects by default (FlowSync now visible without "Show all").
+      Heights: 6,613 desktop / 8,015 tablet / 10,203 mobile; no overflow.
 
 - [x] Commit on `portfolio-v2` (`281ba86`).
 - [x] Fast-forward `main`, push `main` and `portfolio-v2`.

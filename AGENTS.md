@@ -23,10 +23,11 @@ on `PORTFOLIO_DATA`; `hero.js` and `metrics.js` are independent.
 - Syntax: `node --check script.js && node --check assets/js/data.js && node --check assets/js/metrics.js && node --check assets/js/hero.js`
 - Local preview (repo parent must be served so subpath matches):
   `python3 -m http.server 8765` from the parent dir, open `http://localhost:8765/portfolio/`.
-- Cache-bust query is `?v=4` on `style.css` and all scripts; bump it when changing those files.
+- Cache-bust query is `?v=5` on `style.css` and all scripts; bump it when changing those files.
 
 ## Layout defaults (keep the page compact)
-- Projects: first 3 visible; the rest open via `#showAllProjects` (`script.js` uses `idx >= 3`).
+- Projects: all `featured` cards visible (currently 4); the rest open via
+  `#showAllProjects` (`script.js` uses the featured count).
 - Experience: all roles are collapsed `<details>` rows by default.
 - Research: cards are collapsed `<details>`; abstract opens on click.
 - Leadership/education/certifications sit inside the `details.bg-more` block.

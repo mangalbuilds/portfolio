@@ -59,9 +59,9 @@ Add an object to the `projects` array with this shape:
 Only state what is verified. Do not invent metrics, users, revenue or SLAs.
 
 ### Expansion defaults
-- The first **3** projects render immediately; the rest are hidden until
-  "Show all projects" is clicked. Change the threshold in `script.js`
-  (`idx >= 3`) if needed.
+- All `featured` projects (currently 4) render immediately; the rest are hidden
+  until "Show all projects" is clicked. Adjust `featured` in `data.js` to change
+  the default set.
 - Experience rows, research abstracts and the leadership/education block are
   native `<details>` elements and start collapsed to keep the page short.
   They remain accessible by click or keyboard.

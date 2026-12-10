@@ -27,7 +27,7 @@ AI-powered applications, automation workflows, open-source n8n nodes, and a loca
 
 ## Layout defaults (compact)
 - npm: 4-col desktop, 2-col ≤1024, 1-col ≤760; chips hidden ≤480.
-- Projects: 3 visible, rest behind `#showAllProjects`.
+- Projects: all featured (4) visible, rest behind `#showAllProjects`.
 - Experience: collapsed `<details>` rows; leadership/education/certs in `details.bg-more`.
 - Research: collapsed `<details>` abstracts.
 - Hero: mobile viewBox `500×520`; log list hidden ≤480, simulated note visible.

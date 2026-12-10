@@ -4,17 +4,18 @@
 - Branch: `main` (fast-forwarded from `portfolio-v2`; `portfolio-v2` also pushed).
 - Status: **Deployed and live** at https://mangalbuilds.github.io/portfolio/
 - Agentplace FlowSync is now a **Live agent**: https://qzwlui9nixqp.run.agentplace.io
-  (4th project card, visible via "Show all"; badge `Live agent`, statusNote updated).
-- Cache-bust is `?v=4`.
+  (featured card, visible by default; badge `Live agent`, statusNote updated).
+- Cache-bust is `?v=5`.
 - GitHub Pages published the push in ~30s (branch-based, `main` root, `.nojekyll`).
 
 ## Compression pass (2026-12-10)
 Page heights (actual, CDP):
-- Desktop 1440: **10,873 → 6,361 px** (−41%). Targets 5,500–6,500 hit.
-- Mobile 390: **17,170 → 9,845 px** (−43%). Targets 8,000–10,000 hit.
-- Tablet 768: 7,762 px, no overflow.
+- Desktop 1440: **10,873 → 6,613 px** (−39%). ~113px over 6,500 target after
+  making the 4th featured card (FlowSync) visible.
+- Mobile 390: **17,170 → 10,203 px** (−41%). ~203px over 10,000 target; no overflow.
+- Tablet 768: 8,015 px, no overflow.
 
-How: tighter spacing; 4-col npm cards; 3 projects visible + "Show all"; experience and
+How: tighter spacing; 4-col npm cards; all featured projects visible + "Show all"; experience and
 research as collapsed `<details>`; leadership/education/certs inside `details.bg-more`;
 2-line package summaries; mobile hides package chips and hero log list (simulated note stays);
 hero now reads "Curious by nature. / Learning by building." with a factual lead;

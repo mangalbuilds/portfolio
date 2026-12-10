@@ -103,6 +103,9 @@
   function renderProjects() {
     var mount = document.getElementById("projectGrid");
     if (!mount || !D.projects) return;
+    var featuredCount = D.projects.filter(function (p) { return p.featured; }).length;
+    var visibleCount = featuredCount || 3;
+    var extraCount = D.projects.length - visibleCount;
     mount.innerHTML = D.projects.map(function (p, idx) {
       var cs = p.caseStudy;
       var drawerId = "cs-" + idx;
@@ -111,7 +114,7 @@
       }).join("");
       return (
         '<article class="project-card"' + (p.featured ? ' data-featured="true"' : "") +
-          (idx >= 3 ? ' hidden data-extra="true"' : "") + ">" +
+          (p.featured || (!featuredCount && idx < 3) ? "" : ' hidden data-extra="true"') + ">" +
           '<div class="project-head">' +
             '<div class="project-heading">' +
               badge(p.statusType, p.status) +
@@ -140,7 +143,7 @@
 
     var showAll = document.getElementById("showAllProjects");
     if (showAll) {
-      if (D.projects.length <= 3) {
+      if (extraCount <= 0) {
         showAll.hidden = true;
       } else {
         showAll.textContent = "Show all " + D.projects.length + " projects";
