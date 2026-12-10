@@ -2,1115 +2,510 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MANGAL SOREN — Automation Workflows, APIs &amp; Digital Products</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mangal Soren — AI &amp; Automation Builder</title>
+  <meta name="description"
+    content="Mangal Soren builds AI-powered applications, automation workflows and digital products. Business background, open-source n8n nodes on npm, and a local AI lab.">
+  <meta name="author" content="Mangal Soren">
+  <meta name="theme-color" content="#090B10">
+  <link rel="canonical" href="https://mangalbuilds.github.io/portfolio/">
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mangal Soren — AI &amp; Automation Builder">
+  <meta property="og:description"
+    content="AI-powered applications, automation workflows and digital products. Open-source n8n nodes, Make.com automations and a local AI lab.">
+  <meta property="og:url" content="https://mangalbuilds.github.io/portfolio/">
+  <meta property="og:image" content="https://mangalbuilds.github.io/portfolio/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mangal Soren — AI &amp; Automation Builder">
+  <meta name="twitter:description"
+    content="AI-powered applications, automation workflows and digital products. Open-source n8n nodes, Make.com automations and a local AI lab.">
+  <meta name="twitter:image" content="https://mangalbuilds.github.io/portfolio/assets/img/og-image.png">
 
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css?v=2026_landing_v3">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png">
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css?v=3">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mangal Soren",
+    "jobTitle": "AI & Automation Builder",
+    "url": "https://mangalbuilds.github.io/portfolio/",
+    "email": "mangal@usevance.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Jamshedpur", "addressCountry": "IN" },
+    "sameAs": [
+      "https://github.com/mangalbuilds",
+      "https://www.npmjs.com/~mangalbuilds",
+      "https://www.linkedin.com/in/mangal-soren-1312ba31a/",
+      "https://x.com/Mangal977"
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-    <!-- Minimal Header -->
-    <nav class="navbar">
-        <div class="container nav-inner">
-            <a href="#" class="brand-logo">MANGAL SOREN<span class="dot-accent">.</span></a>
-            <div class="nav-links">
-                <a href="#work" onclick="filterView('work')">WORK</a>
-                <a href="#experience" onclick="filterView('experience')">EXPERIENCE</a>
-                <a href="#research" onclick="filterView('research')">RESEARCH</a>
-                <a href="#skills" onclick="filterView('about')">ABOUT</a>
-                <a href="#contact" class="nav-cta">GET IN TOUCH</a>
-            </div>
-        </div>
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Mangal Soren — home">
+        <span class="brand-mark" aria-hidden="true">MS</span>
+        <span class="brand-text">Mangal Soren</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a class="nav-link" data-section="open-source" href="#open-source">Open Source</a>
+        <a class="nav-link" data-section="automation" href="#automation">Automation</a>
+        <a class="nav-link" data-section="projects" href="#projects">Work</a>
+        <a class="nav-link" data-section="lab" href="#lab">Lab</a>
+        <a class="nav-link" data-section="research" href="#research">Research</a>
+        <a class="nav-link" data-section="experience" href="#experience">Experience</a>
+        <a class="btn btn-primary btn-sm" href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navPanel"
+        aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="nav-panel" id="navPanel" aria-hidden="true" aria-label="Mobile">
+      <a class="nav-link" data-section="open-source" href="#open-source">Open Source</a>
+      <a class="nav-link" data-section="automation" href="#automation">Automation</a>
+      <a class="nav-link" data-section="projects" href="#projects">Work</a>
+      <a class="nav-link" data-section="lab" href="#lab">Lab</a>
+      <a class="nav-link" data-section="research" href="#research">Research</a>
+      <a class="nav-link" data-section="experience" href="#experience">Experience</a>
+      <a class="nav-link" data-section="contact" href="#contact">Contact</a>
     </nav>
+  </header>
 
-    <!-- Hero Section (Steven Bartlett Full Width Minimal Style) -->
-    <section class="hero-section">
-        <div class="container hero-full">
-            <div class="hero-header-badge">
-                <span class="status-indicator"></span> BUILDING • TESTING • ITERATING
-                <span id="istClock" class="clock-badge"><i class="fa-solid fa-clock"></i> --:--:-- IST</span>
-            </div>
-            
-            <h1 class="hero-title">Building Products &amp; Automations</h1>
-            
-            <p class="hero-tagline">
-                I build web products and automation workflows using n8n, APIs, and AI coding tools. My projects include lead routing, B2B outreach, and job discovery. I've also published a custom n8n community node on npm.
-            </p>
-
-            <div class="hero-actions">
-                <a href="#work" class="btn-primary-volt">VIEW PROJECTS <i class="fa-solid fa-arrow-down-right"></i></a>
-                <a href="https://www.linkedin.com/in/mangal-soren-1312ba31a/" target="_blank" class="btn-secondary-dark"><i class="fa-brands fa-linkedin"></i> LINKEDIN</a>
-                <a href="#contact" class="btn-secondary-dark">GET IN TOUCH <i class="fa-solid fa-paper-plane"></i></a>
-            </div>
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> AI &amp; Automation Builder</span>
+          <h1 class="hero-title">Curious by nature.<br><span class="accent">Learning by building.</span></h1>
+          <p class="hero-lead">
+            I build AI applications, automation workflows and open-source tools. With a background in business,
+            I enjoy exploring technology and solving real-world problems.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore my work
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/mangalbuilds" target="_blank" rel="noopener noreferrer">
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.5 11.5 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .321.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              GitHub
+            </a>
+          </div>
+          <ul class="hero-meta">
+            <li>Jamshedpur, India</li>
+            <li>Open to AI &amp; automation work</li>
+            <li><span id="istClock">—</span></li>
+          </ul>
         </div>
+
+        <div class="hero-visual" id="heroVisual">
+          <div class="viz-head">
+            <div class="viz-tabs" role="tablist" aria-label="System visualisation mode">
+              <button class="viz-tab is-active" role="tab" aria-selected="true" aria-controls="heroSvg"
+                data-mode="automation">Automation</button>
+              <button class="viz-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="heroSvg"
+                data-mode="agent">AI Agent</button>
+              <button class="viz-tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="heroSvg"
+                data-mode="rag">Local RAG</button>
+            </div>
+            <button class="viz-play" id="vizPlay" type="button" aria-pressed="true"
+              aria-label="Pause visualisation">
+              <span class="viz-play-dot" aria-hidden="true"></span>
+              <span class="viz-play-label">Pause</span>
+            </button>
+          </div>
+          <div class="viz-canvas-wrap">
+            <svg id="heroSvg" class="viz-svg" viewBox="0 0 1000 360" role="img"
+              aria-label="Simulated system flow diagram"></svg>
+            <div class="viz-tooltip" id="vizTooltip" hidden></div>
+            <span class="viz-bubble b1" aria-hidden="true"></span>
+            <span class="viz-bubble b2" aria-hidden="true"></span>
+            <span class="viz-bubble b3" aria-hidden="true"></span>
+          </div>
+          <div class="viz-log">
+            <div class="viz-log-head">
+              <span class="dot-live" aria-hidden="true"></span> Simulated activity log
+              <span class="viz-log-note">interactive demo — not live traffic</span>
+            </div>
+            <ul class="viz-log-list" id="vizLog" aria-live="off"></ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Mobile Story Highlights Reel -->
-    <div class="mobile-story-reel">
-        <div class="story-track">
-            <a href="https://www.npmjs.com/package/n8n-nodes-whatsapp-callmebot" target="_blank" class="story-item">
-                <div class="story-circle volt-glow"><i class="fa-solid fa-cube"></i></div>
-                <span class="story-title">n8n Node</span>
-            </a>
-            <a href="https://trackkaroai.pages.dev/" target="_blank" class="story-item">
-                <div class="story-circle volt-glow"><i class="fa-solid fa-bolt"></i></div>
-                <span class="story-title">TrackKaro</span>
-            </a>
-            <a href="https://usevance.com/" target="_blank" class="story-item">
-                <div class="story-circle volt-glow"><i class="fa-solid fa-radar"></i></div>
-                <span class="story-title">Vance</span>
-            </a>
-            <a href="https://getprex.com/" target="_blank" class="story-item">
-                <div class="story-circle volt-glow"><i class="fa-solid fa-crosshairs"></i></div>
-                <span class="story-title">Prex</span>
-            </a>
-            <a href="https://www.ughar.in/" target="_blank" class="story-item">
-                <div class="story-circle volt-glow"><i class="fa-solid fa-house"></i></div>
-                <span class="story-title">UGhar</span>
-            </a>
-            <a href="https://kanjo.co.in/" target="_blank" class="story-item">
-                <div class="story-circle"><i class="fa-solid fa-clapperboard"></i></div>
-                <span class="story-title">Kanjo</span>
-            </a>
-            <a href="https://www.creatorlytics.cloud/" target="_blank" class="story-item">
-                <div class="story-circle"><i class="fa-solid fa-chart-simple"></i></div>
-                <span class="story-title">Creatorlytics</span>
-            </a>
-            <a href="https://creatigenhq.com/" target="_blank" class="story-item">
-                <div class="story-circle"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
-                <span class="story-title">CreatiGen</span>
-            </a>
+    <!-- ===== Open source ===== -->
+    <section class="section" id="open-source">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index">01 — Open source</span>
+          <h2>Community nodes on npm</h2>
+          <p class="section-lead">Four MIT-licensed n8n community nodes. Figures are weekly npm downloads, not unique
+            users or customers.</p>
+        </header>
+
+        <div class="metrics-bar" data-metric="combined-wrap">
+          <div class="metric-big">
+            <span class="metric-value" data-metric="combined">1,233</span>
+            <span class="metric-unit">weekly downloads · all packages</span>
+          </div>
+          <div class="metric-meta">
+            <span class="metric-source" data-metric="source">Snapshot · December 10, 2026</span>
+            <a class="link-inline" href="https://www.npmjs.com/~mangalbuilds" target="_blank"
+              rel="noopener noreferrer">npm profile →</a>
+          </div>
         </div>
+
+        <div class="pkg-grid" id="npmGrid"></div>
+
+        <p class="disclaimer">Downloads reflect public weekly npm package downloads and fall back to a dated snapshot
+          when live data is unavailable. They are never represented as users or customers.</p>
+      </div>
+    </section>
+
+    <!-- ===== Automation studio ===== -->
+    <section class="section" id="automation">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index">02 — Automation studio</span>
+          <h2>Make.com &amp; n8n workflows</h2>
+          <p class="section-lead">Reusable, webhook-driven automations — from lead intake to shared workflow libraries
+            and tutorials.</p>
+        </header>
+        <div class="automation-grid" id="automationGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Featured projects ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index">03 — Work</span>
+          <h2>Selected work</h2>
+          <p class="section-lead">Products and automations I have built and tested. Open a card for the problem,
+            architecture, decisions and limits.</p>
+        </header>
+        <div class="project-grid" id="projectGrid"></div>
+        <div class="show-more-wrap">
+          <button type="button" class="btn btn-ghost" id="showAllProjects" aria-expanded="false"
+            aria-controls="projectGrid">Show all projects</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Interactive demos ===== -->
+    <section class="section section-demos" id="demos">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index">04 — Demos</span>
+          <h2>Interactive demos</h2>
+          <p class="section-lead">Three product flows you can click through. All data is sample data.</p>
+        </header>
+
+        <div class="sim-banner" role="note">
+          <span class="sim-tag">Simulation</span>
+          These demos are interactive simulations. They are not connected to live systems and contain no real
+          customer data.
+        </div>
+
+        <div class="sandbox-tabs" role="tablist" aria-label="Demo selection">
+          <button class="sandbox-tab is-active" type="button" role="tab" aria-selected="true"
+            data-console="ughar">UGhar dispatch</button>
+          <button class="sandbox-tab" type="button" role="tab" aria-selected="false" data-console="kanjo">Kanjo mood
+            search</button>
+          <button class="sandbox-tab" type="button" role="tab" aria-selected="false"
+            data-console="creatorlytics">Creatorlytics pipeline</button>
+        </div>
+
+        <div class="demo-panels">
+          <!-- UGhar -->
+          <div class="demo-panel" id="ugharConsolePanel">
+            <div class="demo-panel-head">
+              <span class="chip chip-accent">UGhar · simulated dispatch</span>
+            </div>
+            <p class="demo-label">Step 1 — Select a repair service</p>
+            <div class="service-grid">
+              <button class="service-card is-active" type="button" data-fee="99" aria-pressed="true">
+                <strong>AC repair &amp; checkup</strong>
+                <span>₹99 inspection fee</span>
+              </button>
+              <button class="service-card" type="button" data-fee="99" aria-pressed="false">
+                <strong>Plumbing &amp; leakage</strong>
+                <span>₹99 inspection fee</span>
+              </button>
+              <button class="service-card" type="button" data-fee="149" aria-pressed="false">
+                <strong>Electrical fixes</strong>
+                <span>₹149 inspection fee</span>
+              </button>
+            </div>
+
+            <p class="demo-label">Step 2 — Select a Jamshedpur sector</p>
+            <div class="pill-row">
+              <button class="sector-pill is-active" type="button" data-sector="Bistupur Hub">Bistupur</button>
+              <button class="sector-pill" type="button" data-sector="Sakchi Sector">Sakchi</button>
+              <button class="sector-pill" type="button" data-sector="Sonari Circle">Sonari</button>
+              <button class="sector-pill" type="button" data-sector="Kadma Sector">Kadma</button>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="button" id="dispatchBtn">Request demo dispatch</button>
+
+            <div class="dispatch-screen">
+              <div class="radar-ping" id="radarPingWrap" hidden>
+                <span class="radar-dot" aria-hidden="true"></span>
+                <span>Pinging nearest demo technician in <strong id="selectedSectorName">Bistupur Hub</strong>…</span>
+              </div>
+              <div class="tech-card" id="techAssignmentCard" hidden>
+                <div class="tech-avatar" aria-hidden="true">DT</div>
+                <div class="tech-info">
+                  <div class="tech-top">
+                    <strong>Demo Technician</strong>
+                    <span class="otp-pill">OTP: <strong id="dispatchOtpCode">4829</strong></span>
+                  </div>
+                  <p class="tech-sub">Assigned partner · ETA 12 min (sample)</p>
+                  <p class="tech-fee">Doorstep inspection: <strong id="dispatchFeeText">₹99</strong> (sample)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kanjo -->
+          <div class="demo-panel" id="kanjoConsolePanel" hidden>
+            <div class="demo-panel-head">
+              <span class="chip chip-accent">Kanjo · simulated discovery</span>
+            </div>
+            <p class="demo-label">Select a mood to test feeling-first matching</p>
+            <div class="pill-row">
+              <button class="mood-pill is-active" type="button" data-mood="chill">Chill &amp; unwind</button>
+              <button class="mood-pill" type="button" data-mood="thrill">Adrenaline rush</button>
+              <button class="mood-pill" type="button" data-mood="mystery">Mind-bending</button>
+              <button class="mood-pill" type="button" data-mood="emotional">Emotional</button>
+            </div>
+            <div class="kanjo-grid" id="kanjoStreamGrid">
+              <div class="kanjo-card-item">
+                <div class="kanjo-card-top"><span class="kb-demo">DEMO</span><span class="anime-year">2021 · 12
+                    eps</span></div>
+                <h4 class="anime-card-title">Frieren: Beyond Journey's End</h4>
+                <p class="anime-card-tagline">Calm reflection on time, memory and post-adventure nostalgia.</p>
+                <div class="anime-tag-list"><span>Healing</span><span>Atmospheric</span><span>Peaceful</span></div>
+              </div>
+              <div class="kanjo-card-item">
+                <div class="kanjo-card-top"><span class="kb-demo">DEMO</span><span class="anime-year">2022 · 12
+                    eps</span></div>
+                <h4 class="anime-card-title">Bocchi the Rock!</h4>
+                <p class="anime-card-tagline">Introverted humour with cozy musical bonding energy.</p>
+                <div class="anime-tag-list"><span>Cozy</span><span>Music</span><span>Comedy</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creatorlytics -->
+          <div class="demo-panel" id="creatorlyticsConsolePanel" hidden>
+            <div class="demo-panel-head">
+              <span class="chip chip-accent">Creatorlytics · sample pipeline</span>
+            </div>
+            <p class="demo-label">Sample data — advance the stages to see totals update</p>
+            <div class="deal-grid">
+              <div class="deal-card">
+                <div class="deal-top"><strong>Sample sponsor A</strong><span class="stage-pill stage-won"
+                    id="dealStageBadge1">Closed &amp; paid</span></div>
+                <p class="deal-title-text">Quarterly campaign sponsorship</p>
+                <div class="deal-foot"><span>₹75,000</span>
+                  <button class="btn btn-ghost btn-xs" type="button" id="advanceDeal1">Advance stage</button>
+                </div>
+              </div>
+              <div class="deal-card">
+                <div class="deal-top"><strong>Sample sponsor B</strong><span class="stage-pill stage-pending"
+                    id="dealStageBadge2">In negotiation</span></div>
+                <p class="deal-title-text">Dedicated integration video</p>
+                <div class="deal-foot"><span>₹25,000</span>
+                  <button class="btn btn-ghost btn-xs" type="button" id="advanceDeal2">Advance stage</button>
+                </div>
+              </div>
+            </div>
+            <div class="ticker">
+              <div><span>Total pipeline</span><strong id="crmTotalRevenue">₹75,000</strong></div>
+              <div><span>10% platform cut</span><strong id="crmPlatformCut">₹7,500</strong></div>
+              <div><span>Net creator payout</span><strong id="crmNetPayout">₹67,500</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Local AI Lab ===== -->
+    <section class="section" id="lab">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index">05 — Lab</span>
+          <h2>Local AI lab</h2>
+          <p class="section-lead">A locally hosted workspace for chat, retrieval and approval-gated agents.
+            Experimental, not production.</p>
+        </header>
+        <div class="lab-panel" id="labPanel"></div>
+      </div>
+    </section>
+
+    <!-- ===== Research & learning ===== -->
+    <section class="section" id="research">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index">06 — Research</span>
+          <h2>Research &amp; notes</h2>
+          <p class="section-lead">Quantitative research from my business background, plus topics I keep studying
+            by building.</p>
+        </header>
+        <div class="research-grid" id="researchGrid"></div>
+        <p class="learning-note">
+          Current learning focus: local models and RAG, agent tool-use with approval gates, reliable automation
+          design, and writing clearer documentation for what I build.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Experience & education ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-index">07 — Background</span>
+          <h2>Experience &amp; education</h2>
+          <p class="section-lead">Roles, responsibilities, research and the academic foundation behind the work.</p>
+        </header>
+
+        <div class="experience-list" id="experienceList"></div>
+
+        <details class="bg-more">
+          <summary class="bg-more-summary">
+            <span>Leadership, education &amp; certifications</span>
+            <span class="bg-more-chevron" aria-hidden="true">
+              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </span>
+          </summary>
+          <div class="bg-more-body">
+            <h3 class="subsection-title">Leadership &amp; initiatives</h3>
+            <div class="leadership-grid" id="leadershipGrid"></div>
+
+            <div class="foundation-grid">
+              <div class="foundation-col">
+                <h3 class="subsection-title">Education</h3>
+                <div class="edu-list" id="eduList"></div>
+              </div>
+              <div class="foundation-col">
+                <h3 class="subsection-title">Toolkit</h3>
+                <div class="chip-cloud" id="skillCloud"></div>
+                <h3 class="subsection-title subsection-tight">Certifications</h3>
+                <div class="chip-cloud" id="certCloud"></div>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Contact / footer ===== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-cta">
+        <span class="section-index">08 — Contact</span>
+        <h2 class="footer-title">Let’s build something <span class="accent">useful.</span></h2>
+        <p class="footer-lead">Open to AI &amp; automation work, low-code development, API integrations and product
+          operations. Based in Jamshedpur, India.</p>
+        <div class="footer-actions">
+          <a class="btn btn-primary" href="mailto:mangal@usevance.com">
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            mangal@usevance.com
+          </a>
+          <button class="btn btn-ghost" type="button" onclick="copyEmail()">Copy email</button>
+          <button class="btn btn-ghost" type="button" onclick="openQrModal(event)">Show QR</button>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <div class="footer-col">
+          <span class="footer-label">Elsewhere</span>
+          <a href="https://github.com/mangalbuilds" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.npmjs.com/~mangalbuilds" target="_blank" rel="noopener noreferrer">npm</a>
+          <a href="https://www.linkedin.com/in/mangal-soren-1312ba31a/" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://x.com/Mangal977" target="_blank" rel="noopener noreferrer">X</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-label">Direct</span>
+          <a href="tel:+919771783048">+91 9771783048</a>
+          <a href="https://wa.me/919771783048" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <button class="link-like" type="button" onclick="downloadVCard()">Save contact card</button>
+          <button class="link-like" type="button" onclick="downloadQrCode()">Download QR</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Mangal Soren · Built with plain HTML, CSS and JavaScript.</p>
+        <p class="footer-note">No trackers. Downloads shown are package downloads, not users.</p>
+      </div>
     </div>
+  </footer>
 
-    <!-- Sticky Filter Bar -->
-    <div class="sticky-filter-bar">
-        <div class="container filter-container">
-            <button class="filter-tab active" onclick="filterView('work', this)">WORK</button>
-            <button class="filter-tab" onclick="filterView('experience', this)">EXPERIENCE</button>
-            <button class="filter-tab" onclick="filterView('research', this)">RESEARCH</button>
-            <button class="filter-tab" onclick="filterView('about', this)">ABOUT</button>
-            <button class="filter-tab" onclick="filterView('all', this)">ALL</button>
-        </div>
+  <!-- ===== QR modal ===== -->
+  <div class="modal" id="qrModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+      <button class="qr-close" type="button" aria-label="Close dialog">&times;</button>
+      <span class="eyebrow-sm">Scan to connect</span>
+      <h3 id="qrTitle">Mangal Soren</h3>
+      <p class="modal-lead">Scan with any phone camera to open the portfolio on mobile.</p>
+      <img class="qr-img" src="assets/img/qr-portfolio.png" width="220" height="220"
+        alt="QR code linking to Mangal Soren's portfolio">
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="button" onclick="downloadQrCode()">Download QR</button>
+        <button class="btn btn-ghost" type="button" onclick="copyPortfolioUrl()">Copy link</button>
+      </div>
     </div>
-
-    <!-- Live Apps Section -->
-    <section id="work" class="content-section view-section view-work view-apps view-all">
-        <div class="container">
-            <div class="section-title-wrap">
-                <span class="sub-label">01 / PRODUCTS & PROJECTS</span>
-                <h2 class="title-display">BUILT & <span class="volt-text">TESTED</span></h2>
-            </div>
-
-            <div class="compact-grid">
-
-                <!-- n8n Community Node & Workflow Automation -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> PUBLISHED ON NPM</span>
-                        <div class="domain-pills-wrap">
-                            <a href="https://www.npmjs.com/package/n8n-nodes-whatsapp-callmebot" target="_blank" class="card-domain-link" title="Live npm Package v1.0.3">
-                                <i class="fa-brands fa-npm"></i> npm v1.0.3 <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                            <a href="https://github.com/mangalbuilds/n8n-nodes-whatsapp-callmebot" target="_blank" class="card-domain-link link-github" title="Node Source Code with GitHub Actions CI/CD">
-                                <i class="fa-brands fa-github"></i> Node Repo
-                            </a>
-                            <a href="https://github.com/mangalbuilds/gtm-n8n-agentic-engine" target="_blank" class="card-domain-link link-github" title="n8n Workflows Repository">
-                                <i class="fa-brands fa-github"></i> Workflows
-                            </a>
-                        </div>
-                    </div>
-                    <h3 class="card-heading">n8n-nodes-whatsapp-callmebot &amp; n8n Workflows</h3>
-                    <p class="card-subhead">Published Open-Source n8n Community Node • WhatsApp Gateway &bull; Workflow Template Under Review</p>
-                    <p class="card-summary">Built and published an open-source community node on npm that allows users to send WhatsApp alerts directly from n8n workflows using the CallMeBot API. Configured GitHub Actions CI/CD for automated testing and package release. Also built an accompanying workflow template that is currently submitted for review on the n8n Creator Hub.</p>
-                    
-                    <div class="tag-row">
-                        <span class="tag-volt">n8n Community Node</span>
-                        <span class="tag-volt">TypeScript</span>
-                        <span class="tag-volt">npm Package</span>
-                        <span class="tag-volt">GitHub Actions CI/CD</span>
-                        <span class="tag-volt">CallMeBot API</span>
-                        <span class="tag-volt">n8n Creator Hub (Submitted)</span>
-                    </div>
-
-                    <button type="button" class="accordion-trigger" onclick="toggleCaseStudy(this)">
-                        <span>INSPECT NODE &amp; DETAILS</span> <i class="fa-solid fa-plus"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. WHAT IT DOES</p>
-                        <p class="cs-text">Testing WhatsApp notifications in n8n workflows often requires paid services or complex setup with business verification. This custom community node simplifies the process by letting developers send basic WhatsApp messages and alerts using the CallMeBot gateway.</p>
-
-                        <p class="cs-label">02. DEVELOPMENT &amp; CODE QUALITY</p>
-                        <ul class="cs-bullets">
-                            <li>Built in TypeScript following the n8n community node specification and parameter standards.</li>
-                            <li>Passed linting checks with <code>@n8n/scan-community-package</code> with zero errors.</li>
-                            <li>Automated the publishing pipeline through GitHub Actions with signed package provenance on npm.</li>
-                        </ul>
-
-                        <p class="cs-label">03. WORKFLOW TEMPLATES (SUBMITTED FOR REVIEW)</p>
-                        <ul class="cs-bullets">
-                            <li>Designed a practical workflow connecting webhook triggers to instant WhatsApp notifications and database logging.</li>
-                            <li>Submitted the workflow template to the n8n Creator Hub (currently under review).</li>
-                        </ul>
-
-                        <p class="cs-label">04. LINKS &amp; SOURCE CODE</p>
-                        <p class="cs-text"><strong class="volt-text">&#9679; npm Package:</strong> <a href="https://www.npmjs.com/package/n8n-nodes-whatsapp-callmebot" target="_blank" class="link-volt">npmjs.com/package/n8n-nodes-whatsapp-callmebot</a> &bull; <strong>GitHub Repository:</strong> <a href="https://github.com/mangalbuilds/n8n-nodes-whatsapp-callmebot" target="_blank" class="link-volt">github.com/mangalbuilds/n8n-nodes-whatsapp-callmebot</a>.</p>
-                    </div>
-                </div>
-
-                <!-- TrackKaro AI & Vance -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> WORKING PROTOTYPE</span>
-                        <div class="domain-pills-wrap">
-                            <a href="https://trackkaroai.pages.dev/" target="_blank" class="card-domain-link" title="TrackKaro Lead Routing">
-                                trackkaroai.pages.dev <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                            <a href="https://usevance.com/" target="_blank" class="card-domain-link" title="Vance Outbound Automation">
-                                usevance.com <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                            <a href="https://github.com/mangalbuilds/gtm-n8n-agentic-engine" target="_blank" class="card-domain-link link-github" title="Automation Workflows">
-                                <i class="fa-brands fa-github"></i> Workflows Repo
-                            </a>
-                        </div>
-                    </div>
-                    <h3 class="card-heading">TrackKaro &amp; Vance — Lead Routing &amp; Outbound Workflows</h3>
-                    <p class="card-subhead">Inbound Webhook Handling + B2B Outbound Research Automations</p>
-                    <p class="card-summary">Two related automation projects exploring low-code workflows. <strong>TrackKaro</strong> captures inbound ad form webhooks and routes notifications to Telegram and WhatsApp. <strong>Vance</strong> automates prospect research by querying web sources, checking email formats, and drafting initial outreach messages with LLM prompts.</p>
-                    
-                    <div class="tag-row">
-                        <span class="tag-volt">n8n Workflows</span>
-                        <span class="tag-volt">Webhooks</span>
-                        <span class="tag-volt">Playwright E2E</span>
-                        <span class="tag-volt">Telegram Bot API</span>
-                        <span class="tag-volt">WhatsApp API</span>
-                        <span class="tag-volt">Python &amp; FastAPI</span>
-                        <span class="tag-volt">Supabase / Sheets</span>
-                    </div>
-
-                    <button type="button" class="accordion-trigger" onclick="toggleCaseStudy(this)">
-                        <span>INSPECT WORKFLOW DETAILS</span> <i class="fa-solid fa-plus"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. WHAT WAS BUILT &amp; TESTED</p>
-                        <p class="cs-text">Explored how to reduce manual effort in sales operations by connecting webhooks, messaging APIs, and small LLM prompts inside n8n workflows.</p>
-
-                        <p class="cs-label">02. WORKFLOW BREAKDOWN</p>
-                        <ul class="cs-bullets">
-                            <li><strong>TrackKaro Inbound Routing (Working):</strong> Ingests form webhooks, parses contact details, triggers a Telegram alert with basic lead details, and sends a WhatsApp message via API.</li>
-                            <li><strong>Vance Outbound Flow (Prototype):</strong> Collects domain and company data using search APIs, formats contact information, and generates initial draft outreach emails using AI prompts.</li>
-                            <li><strong>Data Logging:</strong> Tested syncing submitted leads to Google Sheets and Supabase tables for structured tracking.</li>
-                            <li><strong>Automated E2E Testing:</strong> Built dual-environment Playwright test suites (<code>--env local</code> / <code>--env prod</code>) for Vance to verify interactive intent components, Nginx routing, and live SSL uptime with separate HTML audit reports and video captures.</li>
-                        </ul>
-
-                        <p class="cs-label">03. CURRENT STATUS</p>
-                        <p class="cs-text">Workflows are built and tested in local and hosted n8n environments. Frontend landing pages are live at <a href="https://trackkaroai.pages.dev/" target="_blank" class="link-volt">trackkaroai.pages.dev</a> and <a href="https://usevance.com/" target="_blank" class="link-volt">usevance.com</a> as demonstration interfaces.</p>
-                    </div>
-                </div>
-
-                <!-- Prex — Job Discovery Platform -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> LIVE WEB APP</span>
-                        <div class="domain-pills-wrap">
-                            <a href="https://getprex.com/" target="_blank" class="card-domain-link" title="Prex Job Discovery">
-                                getprex.com <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                            <a href="https://www.instagram.com/getprex" target="_blank" class="card-domain-link" title="Prex Instagram">
-                                <i class="fa-brands fa-instagram"></i> @getprex
-                            </a>
-                            <a href="https://github.com/mangalbuilds/getprex" target="_blank" class="card-domain-link link-github" title="Prex Repository">
-                                <i class="fa-brands fa-github"></i> Repo
-                            </a>
-                        </div>
-                    </div>
-                    <h3 class="card-heading">Prex — Startup Job Discovery</h3>
-                    <p class="card-subhead">Automated Scraping &amp; Filtered Alerts for Early-Career Roles</p>
-                    <p class="card-summary">A job discovery web platform and scraping pipeline built to find early-career roles (AI PM, Growth, and Founder's Office). Runs scheduled searches across company career pages and ATS platforms, filters listings by experience level, logs qualified roles to a database, and posts updates to Telegram.</p>
-
-                    <div class="tag-row">
-                        <span class="tag-volt">Web App</span>
-                        <span class="tag-volt">n8n Automation</span>
-                        <span class="tag-volt">Playwright E2E</span>
-                        <span class="tag-volt">Serper API</span>
-                        <span class="tag-volt">Telegram Alerts</span>
-                        <span class="tag-volt">Supabase / SQLite</span>
-                        <span class="tag-volt">Razorpay Checkout</span>
-                    </div>
-
-                    <button type="button" class="accordion-trigger" onclick="toggleCaseStudy(this)">
-                        <span>INSPECT PRODUCT</span> <i class="fa-solid fa-plus"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. WHY I BUILT IT</p>
-                        <p class="cs-text">Searching manually through dozens of startup job boards and ATS pages every day was tedious. I built Prex to automate role discovery and aggregate junior-friendly listings in one place.</p>
-
-                        <p class="cs-label">02. SYSTEM ARCHITECTURE</p>
-                        <ul class="cs-bullets">
-                            <li><strong>Automated Scraping:</strong> Scheduled queries search for fresh openings on ATS platforms such as Ashby, Greenhouse, and Lever.</li>
-                            <li><strong>Rule &amp; LLM Filtering:</strong> Filters out senior and lead titles to focus strictly on entry-level and 0–2 years experience roles.</li>
-                            <li><strong>Notification &amp; Storage:</strong> Sends qualified matches to a private Telegram channel and logs job metadata into a Supabase database.</li>
-                            <li><strong>Web Interface:</strong> Built a web frontend allowing visitors to browse listings, with a Razorpay checkout for optional pro access.</li>
-                            <li><strong>Automated E2E Testing:</strong> Wrote Playwright test suites for local and live production to verify search filters, candidate profile flows, and checkout modals before releases.</li>
-                        </ul>
-
-                        <p class="cs-label">03. CURRENT STATUS</p>
-                        <p class="cs-text"><strong class="volt-text">&#9679; Live Project:</strong> Web interface accessible at <a href="https://getprex.com/" target="_blank" class="link-volt">getprex.com</a>. Code and automation workflows stored on GitHub.</p>
-                    </div>
-                </div>
-
-                <!-- Agentplace FlowSync -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> AUTONOMOUS WORKFLOW</span>
-                        <div class="card-links-group">
-                            <a href="https://github.com/mangalbuilds/gtm-n8n-agentic-engine" target="_blank" class="card-domain-link link-github" title="FlowSync n8n Repository">
-                                <i class="fa-brands fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-                    <h3 class="card-heading">Agentplace FlowSync — Service Intake &amp; Deduplication Engine</h3>
-                    <p class="card-subhead">Idempotent Webhook Pipeline • n8n + Supabase + Telegram</p>
-                    <p class="card-summary">Built an autonomous service-request intake and deduplication engine for Agentplace. Ingests inbound client requests, prevents duplicate ticket creation via deterministic key checks, and dispatches real-time structured alerts.</p>
-                    <div class="tags-row">
-                        <span class="tag-pill">n8n Workflows</span>
-                        <span class="tag-pill">Idempotency</span>
-                        <span class="tag-pill">Webhook Intake</span>
-                        <span class="tag-pill">Telegram Dispatch</span>
-                    </div>
-                    <button class="btn-case-study" onclick="toggleCaseStudy(this)">
-                        Read Architecture &amp; Proof <i class="fa-solid fa-chevron-down"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. WHY I BUILT IT</p>
-                        <p class="cs-text">High-volume service intake webhooks often fire duplicate payloads on retries, cluttering CRMs and triggering repeated notifications. FlowSync enforces strict deduplication before routing.</p>
-
-                        <p class="cs-label">02. SYSTEM ARCHITECTURE</p>
-                        <ul class="cs-bullets">
-                            <li><strong>Webhook Normalization:</strong> Validates incoming request payloads, extracts requester metadata, and normalizes priority &amp; service category.</li>
-                            <li><strong>Idempotent Deduplication:</strong> Checks incoming request signatures against stored state to block duplicate tickets and double-alerts.</li>
-                            <li><strong>Action Items Dispatcher:</strong> Automatically routes qualified tasks and meeting action items to team channels with zero manual triage.</li>
-                        </ul>
-
-                        <p class="cs-label">03. CURRENT STATUS</p>
-                        <p class="cs-text"><strong class="volt-text">&#9679; Verified System:</strong> Tested end-to-end with live n8n execution proofs and deduplication validation.</p>
-                    </div>
-                </div>
-
-                <!-- UGhar -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> WORKING PROTOTYPE</span>
-                        <a href="https://www.ughar.in/" target="_blank" class="card-domain-link">
-                            ughar.in <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                    <h3 class="card-heading">UGhar — Hyperlocal Home Services Prototype</h3>
-                    <p class="card-subhead">Technician Booking &amp; Dispatch Prototype • Jamshedpur</p>
-                    <p class="card-summary">A functional prototype for booking home repair services in Jamshedpur. Built end-to-end user flows including service selection, OTP verification, and dispatch confirmation, exploring a transparent flat inspection fee model through local field research.</p>
-                    
-                    <div class="tag-row">
-                        <span class="tag-volt">Web Prototype</span>
-                        <span class="tag-volt">Next.js</span>
-                        <span class="tag-volt">Supabase</span>
-                        <span class="tag-volt">Firebase Auth</span>
-                        <span class="tag-volt">Field Research</span>
-                    </div>
-
-                    <button type="button" class="accordion-trigger" onclick="toggleCaseStudy(this)">
-                        <span>INSPECT PROTOTYPE DETAILS</span> <i class="fa-solid fa-plus"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. PROBLEM &amp; FIELD FINDINGS</p>
-                        <p class="cs-text">Household repairs in Tier-2/3 cities often face fragmented pricing and inconsistent service. Local interviews with residents across Jamshedpur showed strong preference for a upfront, low inspection fee that gets adjusted into final repair costs.</p>
-
-                        <p class="cs-label">02. USER FLOW</p>
-                        <p class="cs-text">Phone OTP Login → Service Selection (AC, Plumbing, Electrical) → Address Input → 4-Digit OTP Confirmation on Dispatch.</p>
-
-                        <p class="cs-label">03. TESTING &amp; EDGE CASES</p>
-                        <ul class="cs-bullets">
-                            <li>Boundary Validation: Tested form inputs against extreme values, empty fields, and invalid phone numbers.</li>
-                            <li>OTP Expiry: Verified edge cases during network slowdowns and unverified resend attempts.</li>
-                            <li>Mobile Viewports: Tested layout responsiveness across multiple smartphone screen sizes.</li>
-                        </ul>
-
-                        <p class="cs-label">04. CURRENT STATUS</p>
-                        <p class="cs-text"><strong class="volt-text">● Functional Prototype</strong> — Core flow built and tested locally; live as a portfolio demonstration.</p>
-                    </div>
-                </div>
-
-                <!-- Kanjo -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> LIVE WEB PROJECT</span>
-                        <div class="domain-pills-wrap">
-                            <a href="https://kanjo.co.in/" target="_blank" class="card-domain-link">
-                                kanjo.co.in <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </a>
-                            <a href="https://www.instagram.com/kanjo.archive" target="_blank" class="card-domain-link" title="Instagram Archive">
-                                <i class="fa-brands fa-instagram"></i> @kanjo.archive
-                            </a>
-                        </div>
-                    </div>
-                    <h3 class="card-heading">Kanjo — Mood-Based Anime Discovery</h3>
-                    <p class="card-subhead">Exploratory Content Search by Mood &amp; Feeling</p>
-                    <p class="card-summary">A web project exploring content discovery based on mood and emotional intent rather than rigid genres. Researched discovery habits around decision fatigue, organized public anime metadata with mood tags, and built a simple search interface.</p>
-                    
-                    <div class="tag-row">
-                        <span class="tag-volt">Product Research</span>
-                        <span class="tag-volt">Taxonomy Design</span>
-                        <span class="tag-volt">Content Filtering</span>
-                        <span class="tag-volt">UI Design</span>
-                    </div>
-
-                    <button type="button" class="accordion-trigger" onclick="toggleCaseStudy(this)">
-                        <span>INSPECT PROJECT</span> <i class="fa-solid fa-plus"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. THE CONCEPT</p>
-                        <p class="cs-text">Users often struggle to choose content when browsing long alphabetical genre lists. Organizing shows by mood (e.g. calm, high-energy, thoughtful) simplifies selection.</p>
-
-                        <p class="cs-label">02. HOW IT WORKS</p>
-                        <p class="cs-text">Mood Input Chip Selection → Filtered Tag Query → Display Matched Recommendations with context.</p>
-
-                        <p class="cs-label">03. UI &amp; RESPONSIVENESS</p>
-                        <ul class="cs-bullets">
-                            <li>Handled empty query states with clear fallback recommendations.</li>
-                            <li>Designed touch-friendly chips and mobile-first card layouts.</li>
-                        </ul>
-
-                        <p class="cs-label">04. CURRENT STATUS</p>
-                        <p class="cs-text"><strong class="volt-text">● Live &amp; Publicly Accessible</strong> at <a href="https://kanjo.co.in/" target="_blank" class="link-volt">kanjo.co.in</a>.</p>
-                    </div>
-                </div>
-
-                <!-- Creatorlytics -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> MVP PROTOTYPE</span>
-                        <a href="https://www.creatorlytics.cloud/" target="_blank" class="card-domain-link">
-                            creatorlytics.cloud <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                    <h3 class="card-heading">Creatorlytics — Creator Deal Tracker</h3>
-                    <p class="card-subhead">Deal Pipeline &amp; Sponsorship Tracking Prototype</p>
-                    <p class="card-summary">A lightweight web app prototype built to help independent creators manage brand sponsorship discussions, track deal progress through a simple pipeline board, and calculate estimated earnings.</p>
-                    
-                    <div class="tag-row">
-                        <span class="tag-volt">FastAPI</span>
-                        <span class="tag-volt">Supabase</span>
-                        <span class="tag-volt">Pipeline UI</span>
-                        <span class="tag-volt">Product Prototype</span>
-                    </div>
-
-                    <button type="button" class="accordion-trigger" onclick="toggleCaseStudy(this)">
-                        <span>INSPECT PROTOTYPE</span> <i class="fa-solid fa-plus"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. THE PROBLEM</p>
-                        <p class="cs-text">Independent creators managing multiple sponsorship inquiries often lose track of follow-ups and agreed terms across scattered email threads.</p>
-
-                        <p class="cs-label">02. USER FLOW</p>
-                        <p class="cs-text">Google Auth Sign-in → Add Sponsorship Deal → Advance Across Pipeline Stages → View Total Pipeline Value.</p>
-
-                        <p class="cs-label">03. TESTING &amp; EDGE CASES</p>
-                        <ul class="cs-bullets">
-                            <li>Verified auth token persistence and API error states during network drops.</li>
-                            <li>Tested numerical formatting, null deal amounts, and currency inputs.</li>
-                        </ul>
-
-                        <p class="cs-label">04. CURRENT STATUS</p>
-                        <p class="cs-text"><strong class="volt-text">● Prototype Stage</strong> — Live demo available at <a href="https://www.creatorlytics.cloud/" target="_blank" class="link-volt">creatorlytics.cloud</a>.</p>
-                    </div>
-                </div>
-
-                <!-- CreatiGenHQ -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><span class="dot-green"></span> EXPERIMENT</span>
-                        <a href="https://creatigenhq.com/" target="_blank" class="card-domain-link">
-                            creatigenhq.com <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
-                    </div>
-                    <h3 class="card-heading">CreatiGenHQ — Video Rough-Cut Assistant Prototype</h3>
-                    <p class="card-subhead">Video Timeline Generation Experiment</p>
-                    <p class="card-summary">A prototype exploring automated rough-cut generation to help creators get past the blank timeline stage when editing video clips, keeping final creative decisions with the user.</p>
-                    
-                    <div class="tag-row">
-                        <span class="tag-volt">Python &amp; FastAPI</span>
-                        <span class="tag-volt">Video Processing</span>
-                        <span class="tag-volt">Prototype</span>
-                    </div>
-
-                    <button type="button" class="accordion-trigger" onclick="toggleCaseStudy(this)">
-                        <span>INSPECT EXPERIMENT</span> <i class="fa-solid fa-plus"></i>
-                    </button>
-
-                    <div class="case-study-drawer">
-                        <p class="cs-label">01. THE CONCEPT</p>
-                        <p class="cs-text">Video creators spend significant time trimming dead air and organizing raw clips. The project experimented with proposing an initial rough cut to speed up assembly.</p>
-
-                        <p class="cs-label">02. WORKFLOW</p>
-                        <p class="cs-text">Media Upload → Suggested Timeline Cuts → User Review &amp; Export.</p>
-
-                        <p class="cs-label">03. CURRENT STATUS</p>
-                        <p class="cs-text"><strong class="volt-text">● Experimental Project</strong> — Available at creatigenhq.com.</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- How I Work Section -->
-    <section id="process" class="content-section view-section view-about view-skills view-all">
-        <div class="container">
-            <div class="section-title-wrap">
-                <span class="sub-label">APPROACH &amp; METHODOLOGY</span>
-                <h2 class="title-display">HOW I <span class="volt-text">WORK</span></h2>
-            </div>
-
-            <div class="process-flow-grid">
-                <div class="process-card">
-                    <span class="process-num">01</span>
-                    <h3 class="process-title">UNDERSTAND PAIN</h3>
-                    <p class="process-desc">Pinpoint operational bottlenecks and user needs through direct conversations and research.</p>
-                </div>
-                <div class="process-card">
-                    <span class="process-num">02</span>
-                    <h3 class="process-title">BUILD WORKING FLOWS</h3>
-                    <p class="process-desc">Connect endpoints, services, and webhooks using n8n, APIs, and modern development tools.</p>
-                </div>
-                <div class="process-card">
-                    <span class="process-num">03</span>
-                    <h3 class="process-title">TEST EDGE CASES</h3>
-                    <p class="process-desc">Validate payload formats, handle API error states, test timeouts, and verify UI viewports.</p>
-                </div>
-                <div class="process-card">
-                    <span class="process-num">04</span>
-                    <h3 class="process-title">FIX FRICTION</h3>
-                    <p class="process-desc">Address broken steps, missing inputs, and confusing UX based on test runs.</p>
-                </div>
-                <div class="process-card">
-                    <span class="process-num">05</span>
-                    <h3 class="process-title">DOCUMENT &amp; SHIP</h3>
-                    <p class="process-desc">Write clean documentation, organize repositories, and deploy stable builds.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Visual Interactive Product Console Section -->
-    <section id="playground" class="content-section view-section view-about view-skills view-all">
-        <div class="container">
-            <div class="section-title-wrap">
-                <span class="sub-label">INTERACTIVE DEMOS</span>
-                <h2 class="title-display">FEATURE <span class="volt-text">SIMULATOR</span></h2>
-            </div>
-
-            <!-- Console 3-Tab Switcher Bar -->
-            <div class="sandbox-tab-bar">
-                <button type="button" class="sandbox-tab active" onclick="switchConsoleTab('ughar', this)">
-                    <i class="fa-solid fa-house-chimney"></i> UGhar Dispatch Flow
-                </button>
-                <button type="button" class="sandbox-tab" onclick="switchConsoleTab('kanjo', this)">
-                    <i class="fa-solid fa-masks-theater"></i> Kanjo Mood Search
-                </button>
-                <button type="button" class="sandbox-tab" onclick="switchConsoleTab('creatorlytics', this)">
-                    <i class="fa-solid fa-chart-line"></i> Creatorlytics Pipeline
-                </button>
-            </div>
-
-            <div class="playground-grid">
-                
-                <!-- CONSOLE 1: UGhar Dispatch Simulator -->
-                <div id="ugharConsolePanel" class="playground-box console-panel active">
-                    <div class="playground-header">
-                        <span class="badge-live-volt"><i class="fa-solid fa-house"></i> UGHAR LIVE DISPATCH</span>
-                        <span class="playground-sub">60s Technician Booking Flow</span>
-                    </div>
-
-                    <!-- Step 1: Visual Service Selection Grid -->
-                    <div class="console-step-group">
-                        <label class="input-label">STEP 1: SELECT REPAIR SERVICE</label>
-                        <div class="visual-service-grid">
-                            <div class="visual-service-card active" onclick="selectConsoleService(this, 'AC Servicing & Repair', '99')">
-                                <div class="vcard-icon"><i class="fa-solid fa-snowflake"></i></div>
-                                <div class="vcard-info">
-                                    <strong>AC Repair & Checkup</strong>
-                                    <span class="vcard-fee">₹99 Inspection Fee</span>
-                                </div>
-                            </div>
-                            <div class="visual-service-card" onclick="selectConsoleService(this, 'Plumbing & Leakage Repair', '99')">
-                                <div class="vcard-icon"><i class="fa-solid fa-faucet-drip"></i></div>
-                                <div class="vcard-info">
-                                    <strong>Plumbing & Leakage</strong>
-                                    <span class="vcard-fee">₹99 Inspection Fee</span>
-                                </div>
-                            </div>
-                            <div class="visual-service-card" onclick="selectConsoleService(this, 'Electrical Short Circuit', '149')">
-                                <div class="vcard-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
-                                <div class="vcard-info">
-                                    <strong>Electrical Fixes</strong>
-                                    <span class="vcard-fee">₹149 Inspection Fee</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Step 2: Location Sector Pills -->
-                    <div class="console-step-group" style="margin-top: 15px;">
-                        <label class="input-label">STEP 2: SELECT JAMSHEDPUR SECTOR</label>
-                        <div class="sector-pills-row">
-                            <button type="button" class="sector-pill active" onclick="selectSector(this, 'Bistupur Hub')">Bistupur</button>
-                            <button type="button" class="sector-pill" onclick="selectSector(this, 'Sakchi Sector')">Sakchi</button>
-                            <button type="button" class="sector-pill" onclick="selectSector(this, 'Sonari Circle')">Sonari</button>
-                            <button type="button" class="sector-pill" onclick="selectSector(this, 'Kadma Sector')">Kadma</button>
-                        </div>
-                    </div>
-
-                    <!-- Action Dispatch Button -->
-                    <button type="button" class="btn-primary-volt btn-full-dispatch" onclick="triggerUGharDispatch()"><i class="fa-solid fa-paper-plane"></i> REQUEST 60s DISPATCH</button>
-
-                    <!-- Step 3: Live Dispatch Screen Output -->
-                    <div id="dispatchScreen" class="dispatch-screen-box">
-                        <div id="radarPingWrap" class="radar-ping-wrap" style="display: none;">
-                            <div class="radar-pulse"></div>
-                            <span class="radar-status-text"><i class="fa-solid fa-compass fa-spin"></i> Pinging nearest verified technician in <span id="selectedSectorName">Bistupur Hub</span>...</span>
-                        </div>
-
-                        <div id="techAssignmentCard" class="tech-assignment-card" style="display: flex;">
-                            <div class="tech-avatar-wrap">
-                                <div class="tech-avatar-circle">RK</div>
-                                <span class="tech-badge-online"></span>
-                            </div>
-                            <div class="tech-details-info">
-                                <div class="tech-top-row">
-                                    <h4 class="tech-name">Rahul Kumar <span class="tech-rating">4.9 ★ (140+ jobs)</span></h4>
-                                    <span class="otp-pill">OTP: <strong id="dispatchOtpCode">4829</strong></span>
-                                </div>
-                                <p class="tech-sub-text">Assigned Partner • Sakchi Sector • <strong>ETA 12 Mins</strong></p>
-                                <div class="tech-fee-summary">
-                                    <span class="fee-badge-green"><i class="fa-solid fa-circle-check"></i> Doorstep Inspection: <strong id="dispatchFeeText">₹99</strong> (Waived upon repair)</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CONSOLE 2: Kanjo Mood Discovery Engine Panel -->
-                <div id="kanjoConsolePanel" class="playground-box console-panel" style="display: none;">
-                    <div class="playground-header">
-                        <span class="badge-live-volt"><i class="fa-solid fa-clapperboard"></i> KANJO DISCOVERY ENGINE</span>
-                        <span class="playground-sub">Feeling-First Intent Matcher</span>
-                    </div>
-
-                    <p class="playground-instructions">
-                        Traditional search forces users to scroll 20+ mins by genre. Select a mood to test feeling-first recommendation mapping.
-                    </p>
-
-                    <!-- Mood Chips Selection -->
-                    <div class="mood-chips-row">
-                        <button type="button" class="mood-pill active" onclick="filterKanjoMood(this, 'chill')"><i class="fa-solid fa-mug-hot"></i> Chill & Unwind</button>
-                        <button type="button" class="mood-pill" onclick="filterKanjoMood(this, 'thrill')"><i class="fa-solid fa-fire"></i> Adrenaline Rush</button>
-                        <button type="button" class="mood-pill" onclick="filterKanjoMood(this, 'mystery')"><i class="fa-solid fa-brain"></i> Mind-Bending</button>
-                        <button type="button" class="mood-pill" onclick="filterKanjoMood(this, 'emotional')"><i class="fa-solid fa-heart"></i> Emotional</button>
-                    </div>
-
-                    <!-- Visual Recommendations Stream -->
-                    <div id="kanjoStreamGrid" class="kanjo-stream-grid">
-                        <div class="kanjo-card-item">
-                            <div class="kanjo-card-top">
-                                <span class="match-score-badge">98% INTENT MATCH</span>
-                                <span class="anime-year">2021 • 12 EPS</span>
-                            </div>
-                            <h4 class="anime-card-title">Frieren: Beyond Journey's End</h4>
-                            <p class="anime-card-tagline">Deep, calm reflection on time, memory, and post-adventure nostalgia.</p>
-                            <div class="anime-tag-list">
-                                <span>Healing</span>
-                                <span>Atmospheric</span>
-                                <span>Peaceful</span>
-                            </div>
-                        </div>
-
-                        <div class="kanjo-card-item">
-                            <div class="kanjo-card-top">
-                                <span class="match-score-badge">95% INTENT MATCH</span>
-                                <span class="anime-year">2022 • 12 EPS</span>
-                            </div>
-                            <h4 class="anime-card-title">Bocchi the Rock!</h4>
-                            <p class="anime-card-tagline">Relatable introverted humor with cozy musical bonding energy.</p>
-                            <div class="anime-tag-list">
-                                <span>Cozy</span>
-                                <span>Music</span>
-                                <span>Comedy</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CONSOLE 3: Creatorlytics CRM Pipeline Panel -->
-                <div id="creatorlyticsConsolePanel" class="playground-box console-panel" style="display: none;">
-                    <div class="playground-header">
-                        <span class="badge-live-volt"><i class="fa-solid fa-chart-pie"></i> CREATORLYTICS CRM</span>
-                        <span class="playground-sub">Sponsorship & Deal Manager</span>
-                    </div>
-
-                    <p class="playground-instructions">
-                        Click deal stage buttons below to simulate advancing brand sponsorships from lead stage to closed payment.
-                    </p>
-
-                    <!-- Interactive Kanban Board Cards -->
-                    <div class="crm-pipeline-board">
-                        <div class="crm-deal-card">
-                            <div class="deal-top-row">
-                                <span class="brand-logo-badge"><i class="fa-solid fa-shoe-prints"></i> Nike India</span>
-                                <span id="dealStageBadge1" class="stage-pill stage-won">CLOSED & PAID</span>
-                            </div>
-                            <h4 class="deal-title">Quarterly Reel & Campaign Sponsorship</h4>
-                            <div class="deal-value-row">
-                                <span>Deal Amount: <strong>₹75,000</strong></span>
-                                <button type="button" class="btn-stage-toggle" onclick="toggleDealStage(1)">Advance Stage</button>
-                            </div>
-                        </div>
-
-                        <div class="crm-deal-card">
-                            <div class="deal-top-row">
-                                <span class="brand-logo-badge"><i class="fa-solid fa-utensils"></i> Swiggy Instamart</span>
-                                <span id="dealStageBadge2" class="stage-pill stage-pending">IN NEGOTIATION</span>
-                            </div>
-                            <h4 class="deal-title">Dedicated App Integration Video</h4>
-                            <div class="deal-value-row">
-                                <span>Deal Amount: <strong>₹25,000</strong></span>
-                                <button type="button" class="btn-stage-toggle" onclick="toggleDealStage(2)">Advance Stage</button>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Revenue Ticker -->
-                    <div class="revenue-ticker-box">
-                        <div class="ticker-col">
-                            <span class="ticker-label">Total Pipeline Revenue</span>
-                            <strong id="crmTotalRevenue" class="ticker-val">₹1,00,000</strong>
-                        </div>
-                        <div class="ticker-col">
-                            <span class="ticker-label">10% Platform Cut</span>
-                            <strong id="crmPlatformCut" class="ticker-val">₹10,000</strong>
-                        </div>
-                        <div class="ticker-col">
-                            <span class="ticker-label">Net Creator Payout</span>
-                            <strong id="crmNetPayout" class="ticker-val volt-text">₹90,000</strong>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- QA Philosophy Panel -->
-                <div class="qa-philosophy-box">
-                    <span class="sub-label">TESTING &amp; RELIABILITY</span>
-                    <h3 class="qa-phil-title">HOW I TEST WORKFLOWS</h3>
-                    
-                    <ul class="qa-check-list">
-                        <li>
-                            <i class="fa-solid fa-check-double volt-icon"></i>
-                            <div>
-                                <strong>Clear User Journeys</strong>
-                                <p>Simple booking steps, clear error prompts, and minimal unnecessary clicks.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-shield-halved volt-icon"></i>
-                            <div>
-                                <strong>Input &amp; Payload Validation</strong>
-                                <p>Checking required fields, sanitizing parameters, and handling null API responses.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-key volt-icon"></i>
-                            <div>
-                                <strong>Auth &amp; Session Handling</strong>
-                                <p>Testing token expiry, login fallbacks, and secure API key management.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <i class="fa-solid fa-mobile-screen-button volt-icon"></i>
-                            <div>
-                                <strong>Responsive Layouts</strong>
-                                <p>Checking cards, inputs, and touch targets across desktop and mobile screens.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="content-section view-section view-experience view-all">
-        <div class="container">
-            <div class="section-title-wrap">
-                <span class="sub-label">02 / ROLES &amp; PROJECTS</span>
-                <h2 class="title-display">EXPERIENCE &amp; <span class="volt-text">PROJECTS</span></h2>
-            </div>
-
-            <div class="experience-list">
-
-                <!-- TrackKaro & Vance -->
-                <div class="xp-item-minimal">
-                    <div class="xp-header-row">
-                        <div>
-                            <h3 class="xp-role-title">Automation &amp; Product Builder</h3>
-                            <span class="xp-org-name">TrackKaro &amp; Vance (<a href="https://trackkaroai.pages.dev/" target="_blank" class="link-volt">trackkaroai.pages.dev</a> &bull; <a href="https://usevance.com/" target="_blank" class="link-volt">usevance.com</a>)</span>
-                        </div>
-                        <span class="xp-duration">Jan 2026 – Present</span>
-                    </div>
-                    <ul class="xp-bullet-points">
-                        <li>Built and tested webhook-driven n8n automations for lead capture, payload parsing, and instant alerts to Telegram and WhatsApp.</li>
-                        <li>Developed and published an open-source n8n community node (<code>n8n-nodes-whatsapp-callmebot</code>) on npm with automated CI/CD via GitHub Actions.</li>
-                        <li>Experimented with prospect research workflows using search APIs and LLM prompts to gather account information and draft introductory outreach emails.</li>
-                        <li>Connected automated workflows to Supabase and Google Sheets to store lead details and maintain organized records.</li>
-                        <li>Configured dual-environment Playwright regression tests for Vance to validate UI interactions, live routing, and SSL uptime with automated audit reports.</li>
-                        <li>Used AI coding tools (Antigravity, Claude, Cursor) to write, debug, and improve workflow JavaScript, API calls, and web components.</li>
-                    </ul>
-                </div>
-
-                <!-- Prex -->
-                <div class="xp-item-minimal">
-                    <div class="xp-header-row">
-                        <div>
-                            <h3 class="xp-role-title">Project Builder</h3>
-                            <span class="xp-org-name">Prex (<a href="https://getprex.com/" target="_blank" class="link-volt">getprex.com</a>)</span>
-                        </div>
-                        <span class="xp-duration">2026 – Present</span>
-                    </div>
-                    <ul class="xp-bullet-points">
-                        <li>Built an automated job discovery pipeline using n8n and search APIs to scan startup career pages across Ashby, Greenhouse, and Lever.</li>
-                        <li>Set up LLM filtering prompts and criteria to screen out senior requirements and flag 0–2 years experience roles.</li>
-                        <li>Automated alerts to a Telegram feed and synced verified listings to a database for easy review.</li>
-                        <li>Developed the web interface with an integrated Razorpay checkout for optional pro membership.</li>
-                        <li>Wrote Playwright end-to-end tests to verify search filters, candidate profile flows, and checkout triggers across local and production releases.</li>
-                    </ul>
-                </div>
-
-                <!-- UGhar -->
-                <div class="xp-item-minimal">
-                    <div class="xp-header-row">
-                        <div>
-                            <h3 class="xp-role-title">Product &amp; Operations Builder</h3>
-                            <span class="xp-org-name">UGhar (Hyperlocal Home Services Prototype)</span>
-                        </div>
-                        <span class="xp-duration">Jan 2026 – Present</span>
-                    </div>
-                    <ul class="xp-bullet-points">
-                        <li>Built and tested a hyperlocal web prototype connecting households with local service technicians in Jamshedpur.</li>
-                        <li>Designed and tested core user flows: phone OTP login, service selection, checkout, and dispatch confirmation.</li>
-                        <li>Identified and fixed UI bugs, form validation errors, and mobile layout issues across different devices.</li>
-                        <li>Conducted local field research across Jamshedpur to test pricing models and customer willingness for a flat ₹99 inspection fee.</li>
-                    </ul>
-                </div>
-
-                <!-- Kanjo -->
-                <div class="xp-item-minimal">
-                    <div class="xp-header-row">
-                        <div>
-                            <h3 class="xp-role-title">Product &amp; Market Research</h3>
-                            <span class="xp-org-name">Kanjo (<a href="https://kanjo.co.in/" target="_blank" class="link-volt">kanjo.co.in</a>)</span>
-                        </div>
-                        <span class="xp-duration">Sep 2026 – Present</span>
-                    </div>
-                    <ul class="xp-bullet-points">
-                        <li>Built a web project exploring content discovery based on viewer mood and emotional intent.</li>
-                        <li>Researched user discovery habits and organized public anime metadata around mood tags and themes.</li>
-                        <li>Designed and tested mood-based filtering flows and mobile navigation.</li>
-                    </ul>
-                </div>
-
-                <!-- Tata Steel -->
-                <div class="xp-item-minimal">
-                    <div class="xp-header-row">
-                        <div>
-                            <h3 class="xp-role-title">Finance Intern</h3>
-                            <span class="xp-org-name">Tata Steel Ltd</span>
-                        </div>
-                        <span class="xp-duration">Jun 2024 – Jul 2024</span>
-                    </div>
-                    <ul class="xp-bullet-points">
-                        <li>Assisted the Finance &amp; Accounts team with financial datasets using MS Excel.</li>
-                        <li>Conducted data cleaning, reconciliations, and analysis using Pivot Tables and VLOOKUP.</li>
-                        <li>Supported employee payroll and EPF documentation checks.</li>
-                    </ul>
-                </div>
-
-                <!-- Digital Remedy -->
-                <div class="xp-item-minimal">
-                    <div class="xp-header-row">
-                        <div>
-                            <h3 class="xp-role-title">Marketing Intern</h3>
-                            <span class="xp-org-name">Digital Remedy Techies</span>
-                        </div>
-                        <span class="xp-duration">Sep 2022 – Nov 2022</span>
-                    </div>
-                    <ul class="xp-bullet-points">
-                        <li>Tracked campaign performance across Meta platforms using reach, engagement, CTR, and cost metrics.</li>
-                        <li>Conducted competitor research to support marketing decisions.</li>
-                        <li>Coordinated with design and content teams to track deliverables.</li>
-                    </ul>
-                </div>
-
-                <!-- Vooz Pvt Ltd -->
-                <div class="xp-item-minimal">
-                    <div class="xp-header-row">
-                        <div>
-                            <h3 class="xp-role-title">Marketing Intern</h3>
-                            <span class="xp-org-name">Vooz Pvt Ltd</span>
-                        </div>
-                        <span class="xp-duration">Jan 2020 – Feb 2020</span>
-                    </div>
-                    <ul class="xp-bullet-points">
-                        <li>Reached out to college clubs and societies to explore bulk merchandise orders.</li>
-                        <li>Researched competitor pricing and customer preferences to support product positioning.</li>
-                    </ul>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Leadership & Campus Initiatives Section -->
-    <section id="leadership" class="content-section view-section view-experience view-all">
-        <div class="container">
-            <div class="section-title-wrap">
-                <span class="sub-label">03 / LEADERSHIP & OUTREACH</span>
-                <h2 class="title-display">LEADERSHIP & <span class="volt-text">INITIATIVES</span></h2>
-            </div>
-
-            <div class="compact-grid">
-                <!-- Convenor Roots -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><i class="fa-solid fa-users"></i> LEADERSHIP</span>
-                        <span class="xp-duration">DBE, Univ of Delhi</span>
-                    </div>
-                    <h3 class="card-heading">Convenor — Roots: Social Service Club</h3>
-                    <p class="card-subhead">Department of Business Economics, University of Delhi</p>
-                    <ul class="xp-bullet-points" style="margin-top: 12px;">
-                        <li>Led 15-member team for CSR initiative planning & on-ground execution.</li>
-                        <li>Coordinated with NGO partners and managed vendor communication.</li>
-                        <li>Monitored budgets and ensured timely execution of events.</li>
-                    </ul>
-                </div>
-
-                <!-- TEDxDBE -->
-                <div class="card-minimal">
-                    <div class="card-top-header">
-                        <span class="badge-live-volt"><i class="fa-solid fa-bullhorn"></i> OUTREACH</span>
-                        <span class="xp-duration">TEDx Event</span>
-                    </div>
-                    <h3 class="card-heading">Team Member — TEDxDBE</h3>
-                    <p class="card-subhead">Outreach & Event Logistics</p>
-                    <ul class="xp-bullet-points" style="margin-top: 12px;">
-                        <li>Managed speaker & sponsor outreach (100+ cold emails) and tracked response metrics.</li>
-                        <li>Coordinated speaker scheduling and on-ground event logistics.</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Research & Analytics Section -->
-    <section id="research" class="content-section view-section view-research view-all">
-        <div class="container">
-            <div class="section-title-wrap">
-                <span class="sub-label">03 / QUANTITATIVE ANALYSIS</span>
-                <h2 class="title-display">RESEARCH & <span class="volt-text">STUDIES</span></h2>
-            </div>
-
-            <div class="research-trio-grid">
-                <div class="research-box">
-                    <span class="box-date">Jan 2024 – Apr 2024</span>
-                    <h3 class="box-title">ESG Mutual Fund Performance</h3>
-                    <p class="box-org">Research Analyst @ DBE, University of Delhi</p>
-                    <p class="box-text">Scraped & cleaned NAV data from NSE/AMFI using Python (Pandas). Applied Fama-French 3-Factor Model & Sharpe Ratio to evaluate volatility correlation.</p>
-                </div>
-
-                <div class="research-box">
-                    <span class="box-date">2024</span>
-                    <h3 class="box-title">AI vs. Human Support Trust Gap</h3>
-                    <p class="box-org">Customer Experience Study</p>
-                    <p class="box-text">Designed survey to evaluate trust levels in chatbots vs human agents. Used Mann-Whitney U & Chi-Square tests to identify friction points and propose hybrid models.</p>
-                </div>
-
-                <div class="research-box">
-                    <span class="box-date">BIT Mesra</span>
-                    <h3 class="box-title">Workforce Sentiment Study</h3>
-                    <p class="box-org">Capstone Project @ Concentrix BPO</p>
-                    <p class="box-text">Conducted surveys across 100+ employees to identify sentiment patterns and reduce workplace attrition.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Arsenal & Foundation Section -->
-    <section id="skills" class="content-section view-section view-about view-skills view-all">
-        <div class="container">
-            <div class="split-columns">
-                
-                <!-- Arsenal & Skills -->
-                <div class="column-box">
-                    <span class="sub-label">TOOLKIT &amp; COMPETENCIES</span>
-                    <h3 class="column-heading">SKILLS</h3>
-                    <div class="skill-cloud">
-                        <span class="skill-badge-minimal">n8n Automation</span>
-                        <span class="skill-badge-minimal">Custom n8n Community Nodes</span>
-                        <span class="skill-badge-minimal">npm Package Publishing</span>
-                        <span class="skill-badge-minimal">Webhooks &amp; REST APIs</span>
-                        <span class="skill-badge-minimal">Telegram Bot API</span>
-                        <span class="skill-badge-minimal">WhatsApp API</span>
-                        <span class="skill-badge-minimal">TypeScript (Basics)</span>
-                        <span class="skill-badge-minimal">JavaScript</span>
-                        <span class="skill-badge-minimal">Python (FastAPI, Pandas)</span>
-                        <span class="skill-badge-minimal">Antigravity, Claude, Cursor</span>
-                        <span class="skill-badge-minimal">Supabase &amp; PostgreSQL</span>
-                        <span class="skill-badge-minimal">GitHub &amp; CI/CD</span>
-                        <span class="skill-badge-minimal">Coolify (Self-Hosting)</span>
-                        <span class="skill-badge-minimal">Playwright (E2E Testing)</span>
-                        <span class="skill-badge-minimal">User Flow &amp; Edge Case QA</span>
-                        <span class="skill-badge-minimal">Market &amp; User Research</span>
-                        <span class="skill-badge-minimal">Lead Routing Operations</span>
-                        <span class="skill-badge-minimal">Advanced Excel (Pivot, VLOOKUP)</span>
-                        <span class="skill-badge-minimal">SQL (Basics)</span>
-                    </div>
-
-                    <!-- Certifications -->
-                    <div style="margin-top: 25px;">
-                        <span class="sub-label">VERIFIED CREDENTIALS</span>
-                        <h4 class="column-heading" style="font-size: 1.2rem; margin-top: 5px;">CERTIFICATIONS</h4>
-                        <div class="skill-cloud" style="margin-top: 10px;">
-                            <span class="cert-badge"><i class="fa-solid fa-certificate"></i> IBM Data Analytics</span>
-                            <span class="cert-badge"><i class="fa-solid fa-certificate"></i> Google Digital Marketing</span>
-                            <span class="cert-badge"><i class="fa-solid fa-certificate"></i> CFI Business Intelligence</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Foundation -->
-                <div class="column-box">
-                    <span class="sub-label">ACADEMIC</span>
-                    <h3 class="column-heading">FOUNDATION</h3>
-                    <div class="edu-item">
-                        <span class="edu-yr">2023 – 2025</span>
-                        <h4 class="edu-degree-title">MBA (Business Economics)</h4>
-                        <p class="edu-inst">Department of Business Economics, University of Delhi</p>
-                        <p class="edu-inst" style="color: var(--text-dim); font-size: 0.85rem; margin-top: 4px;">Coursework completed • Two papers pending</p>
-                    </div>
-                    <div class="edu-item" style="margin-top: 20px;">
-                        <div style="display: flex; align-items: center; justify-content: space-between;">
-                            <span class="edu-yr">2018 – 2021</span>
-                            <span class="badge-volt-mini">CGPA: 7.3</span>
-                        </div>
-                        <h4 class="edu-degree-title">BBA (Bachelor of Business Administration)</h4>
-                        <p class="edu-school">Birla Institute of Technology, Mesra (BIT Mesra)</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer id="contact">
-        <div class="container footer-content">
-            <h2 class="footer-title">LET’S BUILD SOMETHING <span class="volt-text">USEFUL.</span></h2>
-            <p class="footer-tagline">Open to roles in AI Automation, n8n / Low-Code Development, API Integrations, and Product Operations.</p>
-
-            <div class="contact-links">
-                <a href="mailto:mangal@usevance.com" class="contact-btn"><i class="fa-solid fa-envelope"></i> mangal@usevance.com</a>
-                <a href="tel:9771783048" class="contact-btn"><i class="fa-solid fa-phone"></i> +91 9771783048</a>
-                <a href="https://wa.me/919771783048" target="_blank" class="contact-btn contact-btn-wa"><i class="fa-brands fa-whatsapp"></i> WHATSAPP CHAT</a>
-                <a href="javascript:void(0)" onclick="downloadVCard()" class="contact-btn contact-btn-vcard"><i class="fa-solid fa-address-card"></i> SAVE VCARD</a>
-                <a href="https://github.com/mangalbuilds" target="_blank" rel="noopener noreferrer" class="contact-btn"><i class="fa-brands fa-github"></i> GITHUB PROFILE</a>
-                <a href="https://github.com/mangalbuilds/portfolio" target="_blank" rel="noopener noreferrer" class="contact-btn"><i class="fa-solid fa-code-branch"></i> PORTFOLIO REPO</a>
-                <a href="https://www.linkedin.com/in/mangal-soren-1312ba31a/" target="_blank" class="contact-btn"><i class="fa-brands fa-linkedin"></i> LINKEDIN</a>
-                <a href="https://x.com/Mangal977" target="_blank" class="contact-btn"><i class="fa-brands fa-twitter"></i> X (TWITTER)</a>
-            </div>
-
-            <div class="footer-bottom">
-                <p>&copy; 2026 MANGAL SOREN. PORTFOLIO &amp; WORKFLOWS.</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- QR Code Modal -->
-    <div id="qrModal" class="qr-modal-overlay" onclick="closeQrModal(event)">
-        <div class="qr-modal-card" onclick="event.stopPropagation()">
-            <button class="qr-modal-close" onclick="closeQrModal(event)">&times;</button>
-            <div class="qr-header-badge"><span class="dot-green"></span> SCAN TO CONNECT ON MOBILE</div>
-            <h3 class="qr-title">MANGAL SOREN<span class="volt-text">.</span></h3>
-            <p class="qr-subtext">Scan with any phone camera to experience mobile app UI & instant contact sync.</p>
-            
-            <div class="qr-code-box">
-                <div id="qrCodeContainer"></div>
-            </div>
-
-            <div class="qr-actions">
-                <button onclick="downloadQrCode()" class="btn-primary-volt btn-block"><i class="fa-solid fa-download"></i> DOWNLOAD QR FOR RESUME</button>
-                <button onclick="copyPortfolioUrl()" class="btn-secondary-dark btn-block"><i class="fa-solid fa-link"></i> COPY PORTFOLIO URL</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Mobile App Bottom Navigation Dock (iOS / Android App Style) -->
-    <nav class="mobile-bottom-dock">
-        <a href="#work" onclick="filterView('work'); setDockActive(this)" class="dock-item active">
-            <i class="fa-solid fa-layer-group"></i>
-            <span>WORK</span>
-        </a>
-        <a href="#experience" onclick="filterView('experience'); setDockActive(this)" class="dock-item">
-            <i class="fa-solid fa-briefcase"></i>
-            <span>XP</span>
-        </a>
-        <a href="#research" onclick="filterView('research'); setDockActive(this)" class="dock-item">
-            <i class="fa-solid fa-book-open"></i>
-            <span>RESEARCH</span>
-        </a>
-        <a href="#skills" onclick="filterView('about'); setDockActive(this)" class="dock-item">
-            <i class="fa-solid fa-user"></i>
-            <span>ABOUT</span>
-        </a>
-        <a href="#contact" onclick="setDockActive(this)" class="dock-item">
-            <i class="fa-solid fa-paper-plane"></i>
-            <span>CONTACT</span>
-        </a>
-    </nav>
-
-    <!-- Floating Back to Top Button -->
-    <button id="backToTopBtn" class="back-to-top" onclick="scrollToTop()" title="Back to Top">
-        <i class="fa-solid fa-arrow-up"></i>
-        <span>TOP</span>
-    </button>
-
-    <!-- Scripts -->
-    <script src="script.js"></script>
+  </div>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+
+  <noscript>
+    <div class="noscript">This portfolio uses a small amount of JavaScript to render project details and the
+      interactive hero. The main links still work: <a href="https://github.com/mangalbuilds">GitHub</a> ·
+      <a href="https://www.npmjs.com/~mangalbuilds">npm</a> · <a href="mailto:mangal@usevance.com">email</a>.</div>
+  </noscript>
+
+  <!-- Scripts: data → render/interactions → metrics → hero -->
+  <script defer src="assets/js/data.js?v=3"></script>
+  <script defer src="script.js?v=3"></script>
+  <script defer src="assets/js/metrics.js?v=3"></script>
+  <script defer src="assets/js/hero.js?v=3"></script>
 </body>
 
 </html>
