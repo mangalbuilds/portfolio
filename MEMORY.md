@@ -42,13 +42,14 @@ removed duplicate hero "Get in touch" CTA.
 
 ## Post-deploy verification (live origin)
 - Hero: "Curious by nature. / Learning by building."; title correct.
-- Counts: 4 packages, 8 projects (5 hidden), 7 experience rows, 3 research cards.
+- Counts: 4 packages, 8 projects (4 visible, 4 hidden), 7 experience rows, 3 research cards.
+- FlowSync visible by default with `Live agent` badge and its public URL.
 - Live npm label + 1,233 weekly downloads.
-- Desktop 6,384px, mobile 9,845px; no horizontal overflow at 1440/390.
+- Desktop 6,616px, mobile 10,203px; no horizontal overflow at 1440/390.
 - All CSS/JS/images, `robots.txt`, `sitemap.xml` return 200; custom 404 works.
 - No console errors on the live site.
 
 ## Next step
-- Optional: future content edits go in `assets/js/data.js` (and bump `?v=4` when CSS/JS change).
+- Optional: future content edits go in `assets/js/data.js` (and bump `?v=5` when CSS/JS change).
 - Optional: commit author is `ravi@Mangals-MacBook-Air-2.local` (local identity), so GitHub
   may not link it to the profile. Set `git config user.email` for future commits if desired.

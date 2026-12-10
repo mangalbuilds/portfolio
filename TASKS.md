@@ -18,7 +18,7 @@
 - [x] Bump cache-bust to `?v=5` (FlowSync visibility).
 - [x] Mark Agentplace FlowSync as a live agent and add its public URL.
 - [x] Show all featured projects by default (FlowSync now visible without "Show all").
-      Heights: 6,613 desktop / 8,015 tablet / 10,203 mobile; no overflow.
+      Heights: 6,616 desktop / 8,015 tablet / 10,203 mobile; no overflow.
 
 - [x] Commit on `portfolio-v2` (`281ba86`).
 - [x] Fast-forward `main`, push `main` and `portfolio-v2`.
