@@ -41,6 +41,10 @@ Add an object to the `projects` array with this shape:
   status: "Live product",          // shown as a badge
   statusType: "live",             // "live" | "prototype" | "study"
   featured: true,
+  origin: { // optional — only for hackathon builds; omit otherwise
+    text: "Built for Agent Stack 48 (LabLab) · 48h · Dec 2026",
+    href: "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon"
+  },
   tagline: "Short summary.",
   stack: ["n8n", "Supabase"],
   links: [{ label: "site.com", href: "https://...", type: "external" }],
@@ -57,6 +61,14 @@ Add an object to the `projects` array with this shape:
 ```
 
 Only state what is verified. Do not invent metrics, users, revenue or SLAs.
+
+### Hackathon origin line (optional)
+If a project was built for a hackathon, add the optional `origin` object shown above.
+It renders as one muted line under the project role, linking to the event page.
+Keep it factual and subtle: event name, organizer, duration and date only
+(e.g. “Built for Agent Stack 48 (LabLab) · 48h · Dec 2026”). Do not add
+“winner”, placing, or submission claims unless they are verified with a link.
+Projects without `origin` render nothing extra — no layout change needed.
 
 ### Expansion defaults
 - All `featured` projects (currently 4) render immediately; the rest are hidden

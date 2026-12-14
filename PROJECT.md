@@ -6,7 +6,7 @@ AI-powered applications, automation workflows, open-source n8n nodes, and a loca
 
 ## Stack
 - Plain HTML + CSS + vanilla JS. No dependencies, no build.
-- Fonts: Space Grotesk (display) + Inter (body) from Google Fonts.
+- Fonts: Archivo Black (display) + Poppins (body) from Google Fonts.
 - Live data: npm public APIs (`api.npmjs.org` downloads, `registry.npmjs.org` versions),
   CORS-enabled, no keys.
 - Hosting target: GitHub Pages, project subpath `/portfolio/`.
@@ -27,13 +27,15 @@ AI-powered applications, automation workflows, open-source n8n nodes, and a loca
 
 ## Layout defaults (compact)
 - npm: 4-col desktop, 2-col ≤1024, 1-col ≤760; chips hidden ≤480.
-- Projects: all featured (4) visible, rest behind `#showAllProjects`.
+- Projects: featured (Reconcile lead, Vance AI, Prex, FlowSync) visible, rest behind `#showAllProjects`.
+- Hero: yellow block behind “Mangal.” preserved; marquee removed (static cap strip instead).
 - Experience: collapsed `<details>` rows; leadership/education/certs in `details.bg-more`.
 - Research: collapsed `<details>` abstracts.
 - Hero: mobile viewBox `500×520`; log list hidden ≤480, simulated note visible.
 
-## Design tokens
-`--bg:#090B10`, `--surface:#141820`, `--blue:#3B82F6`, `--cyan:#22D3EE`, `--text:#F1F5F9`.
+## Design tokens (refined layer, effective)
+`--bg:#07080B`, `--surface:#0B0C11`, `--card:#0C0E13`, `--ink:#F1EEE6`, `--muted:#A5A49E`,
+`--yellow:#F5C400`, `--blue:#2D63FF`; radii tightened (cards 10px, controls 3–6px).
 
 ## Verified data snapshot (Dec 10, 2026)
 - `n8n-nodes-whatsapp-callmebot` v1.0.7 — 195 weekly downloads

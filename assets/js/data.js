@@ -144,11 +144,66 @@ window.PORTFOLIO_DATA = (function () {
   /* ---- Featured projects -------------------------------------- */
   var projects = [
     {
+      name: "Reconcile",
+      slug: "reconcile",
+      role: "MCP action safety kit",
+      origin: {
+        text: "Built for Agent Stack 48 (LabLab) · 48h · Dec 2026",
+        href: "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon"
+      },
+      status: "Live demo · simulated providers",
+      statusType: "prototype",
+      featured: true,
+      lead: true,
+      preview: "assets/img/projects/reconcile-dashboard.webp",
+      previewAlt: "Reconcile demo dashboard showing a recorded, dispatched, verified and decided action.",
+      previewLabel: "Demo dashboard",
+      previewPosition: "center 45%",
+      tagline:
+        "A tool for AI agents that records intent before tool calls, checks provider evidence, and does not retry when the outcome is unknown.",
+      stack: ["MCP", "Python", "FastAPI", "SQLite", "Pytest", "MCP SDK 2.3.0"],
+      links: [
+        { label: "reconcile.vancegrowth.pro", href: "https://reconcile.vancegrowth.pro", type: "external" },
+        { label: "Repository", href: "https://github.com/mangalbuilds/reconcile", type: "github" }
+      ],
+      caseStudy: {
+        problem:
+          "MCP tool calls can fail after an action is dispatched but before the agent receives a response. A blind retry can duplicate a payment, notification or ticket.",
+        solution:
+          "Reconcile persists intent before dispatch, checks provider evidence when available, and resolves each action as CONFIRMED, FAILED or UNKNOWN. Unknown outcomes are escalated to a human review queue instead of being retried.",
+        architecture: [
+          "Intent is persisted with a deterministic action record before any provider call.",
+          "Provider adapters return uniform evidence for the simulated payment and notification services.",
+          "A SQLite action ledger tracks attempts, evidence and terminal outcomes.",
+          "A FastAPI demo dashboard and a local stdio MCP server share the same safety core."
+        ],
+        decisions: [
+          "Treated UNKNOWN as a first-class outcome instead of collapsing uncertainty into success or failure.",
+          "Kept the safety core separate from simulated providers so adapters can change without rewriting resolution logic.",
+          "Added a human review queue for actions that cannot be verified from available evidence."
+        ],
+        testing: [
+          "90 tests pass locally with pytest.",
+          "Benchmark: 20 simulated trials per approach per scenario across 5 scenarios (300 trials total).",
+          "Duplicate trials: baseline A 80/100; B and C 0/100. Unresolved: B 40/100; C 20/100, with all 20 notification unknowns escalated for human review."
+        ],
+        learned:
+          "Reliable agents need an uncertainty policy, not a better retry loop.",
+        statusNote:
+          "Live demo and local MCP server. Payment and notification providers are simulated; no real money or messages are sent. MIT licensed."
+      }
+    },
+    {
       name: "Vance AI",
       role: "Outbound research & lead routing",
       status: "Live product",
       statusType: "live",
       featured: true,
+      slug: "vance",
+      preview: "assets/img/projects/vance-architecture.webp",
+      previewAlt: "Vance AI workflow diagram showing live buying signals routed into booked meetings.",
+      previewLabel: "Workflow map",
+      previewPosition: "center",
       tagline:
         "Webhook-driven automation that researches prospect accounts and routes inbound leads to messaging channels.",
       stack: ["n8n", "Webhooks", "Search APIs", "LLM prompts", "Supabase", "Playwright"],
@@ -188,8 +243,13 @@ window.PORTFOLIO_DATA = (function () {
       status: "Live web app",
       statusType: "live",
       featured: true,
+      slug: "prex",
+      preview: "assets/img/projects/prex-dashboard.webp",
+      previewAlt: "Prex product interface showing job filters, role cards and an early-career job stream.",
+      previewLabel: "Product UI",
+      previewPosition: "center 42%",
       tagline:
-        "A job discovery platform and scraping pipeline that surfaces early-career startup roles.",
+        "A job search site and pipeline that collects early-career startup roles from company career pages and ATS boards.",
       stack: ["n8n", "Playwright", "Serper API", "Supabase", "Telegram", "Razorpay"],
       links: [
         { label: "getprex.com", href: "https://getprex.com/", type: "external" },
@@ -226,9 +286,14 @@ window.PORTFOLIO_DATA = (function () {
       role: "Inbound lead routing",
       status: "Live web project",
       statusType: "live",
-      featured: true,
+      featured: false,
+      slug: "trackkaro",
+      preview: "assets/img/projects/trackkaro-live.webp",
+      previewAlt: "TrackKaro AI live landing page showing lead intake and instant routing.",
+      previewLabel: "Live site",
+      previewPosition: "center 34%",
       tagline:
-        "Inbound form webhooks validated and routed instantly to Telegram and WhatsApp for faster follow-up.",
+        "Inbound form webhooks are validated and routed to Telegram and WhatsApp so follow-up happens sooner.",
       stack: ["n8n", "Webhooks", "Telegram Bot API", "WhatsApp API", "Google Sheets"],
       links: [
         { label: "trackkaroai.pages.dev", href: "https://trackkaroai.pages.dev/", type: "external" }
@@ -262,8 +327,13 @@ window.PORTFOLIO_DATA = (function () {
       status: "Live agent",
       statusType: "live",
       featured: true,
+      slug: "flowsync",
+      preview: "assets/img/projects/flowsync-chat.webp",
+      previewAlt: "FlowSync live agent conversation mapping an order-to-payment reconciliation workflow.",
+      previewLabel: "Live agent",
+      previewPosition: "center 42%",
       tagline:
-        "An idempotent service-request intake engine that blocks duplicate tickets before routing.",
+        "A service-request intake system that checks for duplicates before creating tickets or sending alerts.",
       stack: ["n8n", "Supabase", "Telegram", "Idempotency"],
       links: [
         { label: "Live agent", href: "https://qzwlui9nixqp.run.agentplace.io", type: "external" },
@@ -294,10 +364,15 @@ window.PORTFOLIO_DATA = (function () {
     },
     {
       name: "UGhar",
-      role: "Hyperlocal home services",
+      role: "Local home services",
       status: "Working prototype",
       statusType: "prototype",
       featured: false,
+      slug: "ughar",
+      preview: "assets/img/projects/ughar-app.webp",
+      previewAlt: "UGhar mobile app home screen showing home-service categories and nearby picks.",
+      previewLabel: "Mobile prototype",
+      previewPosition: "center 32%",
       tagline:
         "A home-repair booking prototype with OTP login, service selection and technician dispatch.",
       stack: ["Next.js", "Supabase", "Firebase Auth", "Field research"],
@@ -332,8 +407,13 @@ window.PORTFOLIO_DATA = (function () {
       status: "Live web project",
       statusType: "live",
       featured: false,
+      slug: "kanjo",
+      preview: "assets/img/projects/kanjo-live.webp",
+      previewAlt: "Kanjo live landing page showing mood-based discovery.",
+      previewLabel: "Live site",
+      previewPosition: "center 38%",
       tagline:
-        "A content discovery experiment that maps mood and intent to curated recommendations.",
+        "A content discovery experiment that returns recommendations based on the mood you select.",
       stack: ["Product research", "Taxonomy", "UI design"],
       links: [{ label: "kanjo.co.in", href: "https://kanjo.co.in/", type: "external" }],
       caseStudy: {
@@ -355,7 +435,7 @@ window.PORTFOLIO_DATA = (function () {
           "Mobile navigation and chip interaction."
         ],
         learned:
-          "A smaller, well-chosen taxonomy feels smarter than an exhaustive one.",
+          "A smaller, well-chosen set of mood tags is clearer to use than an exhaustive list.",
         statusNote: "Live and publicly accessible at kanjo.co.in."
       }
     },
@@ -365,6 +445,11 @@ window.PORTFOLIO_DATA = (function () {
       status: "MVP prototype",
       statusType: "prototype",
       featured: false,
+      slug: "creatorlytics",
+      preview: "assets/img/projects/creatorlytics-live.webp",
+      previewAlt: "Creatorlytics live landing page showing the sponsorship CRM for creators.",
+      previewLabel: "Live site",
+      previewPosition: "center 34%",
       tagline:
         "A lightweight pipeline for creators to track brand sponsorship deals and estimated earnings.",
       stack: ["FastAPI", "Supabase", "Pipeline UI"],
@@ -398,8 +483,13 @@ window.PORTFOLIO_DATA = (function () {
       status: "Experiment",
       statusType: "prototype",
       featured: false,
+      slug: "creatigenhq",
+      preview: "assets/img/projects/creatigenhq-live.webp",
+      previewAlt: "CreatiGenHQ live landing page showing the first-draft video workflow.",
+      previewLabel: "Live site",
+      previewPosition: "center 34%",
       tagline:
-        "A prototype that proposes an initial rough cut so creators can get past the blank timeline.",
+        "A prototype that proposes an initial rough cut, giving creators footage they can edit from.",
       stack: ["Python", "FastAPI", "Video processing"],
       links: [{ label: "creatigenhq.com", href: "https://creatigenhq.com/", type: "external" }],
       caseStudy: {
@@ -475,7 +565,7 @@ window.PORTFOLIO_DATA = (function () {
     exploring: [
       "Broader evaluation harnesses",
       "Multi-model routing",
-      "Longer-running autonomous tasks"
+      "Longer-running tasks with approval steps"
     ],
     note: "Experimental project. No public repository or hosted URL is available yet."
   };
@@ -483,15 +573,16 @@ window.PORTFOLIO_DATA = (function () {
   /* ---- Experience, education, research ------------------------ */
   var experience = [
     {
-      role: "Automation & Product Builder",
-      org: "TrackKaro & Vance",
+      group: "independent",
+      role: "AI & Automation Builder",
+      org: "Vance AI · TrackKaro",
       orgLinks: [
-        { label: "trackkaroai.pages.dev", href: "https://trackkaroai.pages.dev/" },
-        { label: "usevance.com", href: "https://usevance.com/" }
+        { label: "usevance.com", href: "https://usevance.com/" },
+        { label: "trackkaroai.pages.dev", href: "https://trackkaroai.pages.dev/" }
       ],
       period: "Jan 2026 – Present",
       bullets: [
-        "Built and tested webhook-driven n8n automations for lead capture, payload parsing and instant Telegram / WhatsApp alerts.",
+        "Built and tested webhook-driven n8n automations for lead capture, payload parsing and Telegram / WhatsApp alerts.",
         "Developed and published an open-source n8n community node on npm with CI/CD via GitHub Actions.",
         "Experimented with prospect research workflows using search APIs and LLM prompts.",
         "Connected workflows to Supabase and Google Sheets for structured record keeping.",
@@ -500,31 +591,34 @@ window.PORTFOLIO_DATA = (function () {
       ]
     },
     {
-      role: "Project Builder",
+      group: "independent",
+      role: "Independent Product Builder",
       org: "Prex",
       orgLinks: [{ label: "getprex.com", href: "https://getprex.com/" }],
       period: "2026 – Present",
       bullets: [
         "Built an automated job discovery pipeline with n8n and search APIs across Ashby, Greenhouse and Lever.",
         "Set up prompt and rule filtering to flag entry-level roles.",
-        "Automated Telegram alerts and synced verified listings to a database.",
+        "Automated Telegram alerts and saved matching listings to a database.",
         "Developed the web interface with an integrated Razorpay checkout.",
         "Wrote Playwright end-to-end tests across local and production releases."
       ]
     },
     {
-      role: "Product & Operations Builder",
+      group: "independent",
+      role: "Product & Operations",
       org: "UGhar",
       orgLinks: [],
       period: "Jan 2026 – Present",
       bullets: [
-        "Built and tested a hyperlocal web prototype connecting households with local service technicians.",
+        "Built and tested a local web prototype connecting households with service technicians.",
         "Designed and tested OTP login, service selection, checkout and dispatch flows.",
         "Fixed UI bugs, validation errors and mobile layout issues.",
         "Ran local field research to test a flat inspection-fee model."
       ]
     },
     {
+      group: "independent",
       role: "Product & Market Research",
       org: "Kanjo",
       orgLinks: [{ label: "kanjo.co.in", href: "https://kanjo.co.in/" }],
@@ -536,6 +630,31 @@ window.PORTFOLIO_DATA = (function () {
       ]
     },
     {
+      group: "independent",
+      role: "Creator Product Builder",
+      org: "Creatorlytics",
+      orgLinks: [{ label: "creatorlytics.cloud", href: "https://www.creatorlytics.cloud/" }],
+      period: "2026",
+      bullets: [
+        "Built a pipeline board for creators to track brand sponsorship deals by stage.",
+        "Added auth-backed sign-in and live pipeline value totals.",
+        "Kept the tool deliberately simple, focused on deal follow-up visibility."
+      ]
+    },
+    {
+      group: "independent",
+      role: "Prototype Builder",
+      org: "CreatiGenHQ",
+      orgLinks: [{ label: "creatigenhq.com", href: "https://creatigenhq.com/" }],
+      period: "2026",
+      bullets: [
+        "Built a prototype that suggests an initial rough cut from raw creator footage.",
+        "Kept final editing decisions with the user; scoped to one assistive step.",
+        "Tested suggested cuts manually on sample clips."
+      ]
+    },
+    {
+      group: "professional",
       role: "Finance Intern",
       org: "Tata Steel Ltd",
       orgLinks: [],
@@ -547,6 +666,7 @@ window.PORTFOLIO_DATA = (function () {
       ]
     },
     {
+      group: "professional",
       role: "Marketing Intern",
       org: "Digital Remedy Techies",
       orgLinks: [],
@@ -558,6 +678,7 @@ window.PORTFOLIO_DATA = (function () {
       ]
     },
     {
+      group: "professional",
       role: "Marketing Intern",
       org: "Vooz Pvt Ltd",
       orgLinks: [],
@@ -606,7 +727,12 @@ window.PORTFOLIO_DATA = (function () {
     }
   ];
 
-  var certifications = ["IBM Data Analytics", "Google Digital Marketing", "CFI Business Intelligence"];
+  var certifications = [
+    { name: "Make Foundation", issuer: "Make", detail: "Issued Dec 2026", verified: true },
+    { name: "IBM Data Analytics", issuer: "IBM", detail: "Certificate", verified: false },
+    { name: "Google Digital Marketing", issuer: "Google", detail: "Certificate", verified: false },
+    { name: "CFI Business Intelligence", issuer: "CFI", detail: "Certificate", verified: false }
+  ];
 
   var skills = [
     "n8n automation",

@@ -112,30 +112,49 @@
       var links = p.links.map(function (l) {
         return '<a href="' + l.href + '" target="_blank" rel="noopener noreferrer" class="link-btn">' + linkIcon(l.type) + l.label + "</a>";
       }).join("");
+      var preview = p.preview
+        ? '<div class="project-preview">' +
+            '<img src="' + p.preview + '" alt="' + p.previewAlt + '" loading="lazy" decoding="async" width="1600" height="900" style="object-position:' + (p.previewPosition || "center") + '">' +
+            '<span class="preview-tag">' + p.previewLabel + "</span>" +
+          "</div>"
+        : "";
+      var origin = p.origin
+        ? '<p class="project-origin">' +
+            (p.origin.href
+              ? '<a href="' + p.origin.href + '" target="_blank" rel="noopener noreferrer">' + p.origin.text + "</a>"
+              : p.origin.text) +
+          "</p>"
+        : "";
       return (
         '<article class="project-card"' + (p.featured ? ' data-featured="true"' : "") +
+          (p.lead ? ' data-lead="true"' : "") +
+          ' data-project="' + (p.slug || "") + '"' +
           (p.featured || (!featuredCount && idx < 3) ? "" : ' hidden data-extra="true"') + ">" +
-          '<div class="project-head">' +
-            '<div class="project-heading">' +
-              badge(p.statusType, p.status) +
-              '<h3 class="project-name">' + p.name + "</h3>" +
-              '<p class="project-role">' + p.role + "</p>" +
+          preview +
+          '<div class="project-body">' +
+            '<div class="project-head">' +
+              '<div class="project-heading">' +
+                badge(p.statusType, p.status) +
+                '<h3 class="project-name">' + p.name + "</h3>" +
+                '<p class="project-role">' + p.role + "</p>" +
+                origin +
+              "</div>" +
+              '<div class="project-links">' + links + "</div>" +
             "</div>" +
-            '<div class="project-links">' + links + "</div>" +
-          "</div>" +
-          '<p class="project-tagline">' + p.tagline + "</p>" +
-          chips(p.stack) +
-          '<button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="' + drawerId + '" data-label="Read case study">' +
-            '<span class="acc-label">Read case study</span>' + icon("chevron", 16) +
-          "</button>" +
-          '<div class="case-study-drawer" id="' + drawerId + '" role="region">' +
-            csSection("Problem", '<p>' + cs.problem + "</p>") +
-            csSection("Solution", '<p>' + cs.solution + "</p>") +
-            csSection("System architecture", csList(cs.architecture)) +
-            csSection("Technical decisions", csList(cs.decisions)) +
-            csSection("Testing &amp; limitations", csList(cs.testing)) +
-            csSection("What I learned", '<p>' + cs.learned + "</p>") +
-            csSection("Status", '<p class="cs-status">' + cs.statusNote + "</p>") +
+            '<p class="project-tagline">' + p.tagline + "</p>" +
+            chips(p.stack) +
+            '<button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="' + drawerId + '" data-label="Read case study">' +
+              '<span class="acc-label">Read case study</span>' + icon("chevron", 16) +
+            "</button>" +
+            '<div class="case-study-drawer" id="' + drawerId + '" role="region">' +
+              csSection("Problem", '<p>' + cs.problem + "</p>") +
+              csSection("Solution", '<p>' + cs.solution + "</p>") +
+              csSection("System architecture", csList(cs.architecture)) +
+              csSection("Technical decisions", csList(cs.decisions)) +
+              csSection("Testing &amp; limitations", csList(cs.testing)) +
+              csSection("What I learned", '<p>' + cs.learned + "</p>") +
+              csSection("Status", '<p class="cs-status">' + cs.statusNote + "</p>") +
+            "</div>" +
           "</div>" +
         "</article>"
       );
@@ -227,14 +246,14 @@
   function renderExperience() {
     var mount = document.getElementById("experienceList");
     if (!mount || !D.experience) return;
-    mount.innerHTML = D.experience.map(function (x, idx) {
+    function item(x) {
       var links = x.orgLinks && x.orgLinks.length
         ? '<div class="xp-links">' + x.orgLinks.map(function (l) {
             return '<a href="' + l.href + '" target="_blank" rel="noopener noreferrer">' + l.label + "</a>";
           }).join("") + "</div>"
         : "";
       return (
-        '<details class="xp-item">' +
+        '<details class="xp-item xp-item--' + (x.group || "independent") + '">' +
           '<summary class="xp-summary">' +
             '<span class="xp-role">' + x.role + "</span>" +
             '<span class="xp-period">' + x.period + "</span>" +
@@ -246,6 +265,20 @@
             '<ul class="xp-list">' + x.bullets.map(function (b) { return "<li>" + b + "</li>"; }).join("") + "</ul>" +
           "</div>" +
         "</details>"
+      );
+    }
+    var groups = [
+      { key: "independent", index: "01", label: "Independent work" },
+      { key: "professional", index: "02", label: "Professional experience" }
+    ];
+    mount.innerHTML = groups.map(function (g) {
+      var items = D.experience.filter(function (x) { return x.group === g.key; });
+      if (!items.length) return "";
+      return (
+        '<div class="xp-group xp-group--' + g.key + '">' +
+          '<h3 class="xp-group-title"><span>' + g.index + " — " + g.label + "</span></h3>" +
+          items.map(item).join("") +
+        "</div>"
       );
     }).join("");
   }
@@ -306,9 +339,18 @@
     if (skills && D.skills) {
       skills.innerHTML = D.skills.map(function (s) { return '<span class="chip">' + s + "</span>"; }).join("");
     }
-    var certs = document.getElementById("certCloud");
+    var certs = document.getElementById("certList");
     if (certs && D.certifications) {
-      certs.innerHTML = D.certifications.map(function (c) { return '<span class="chip chip-accent">' + c + "</span>"; }).join("");
+      certs.innerHTML = D.certifications.map(function (c) {
+        var meta = c.issuer + (c.detail ? " · " + c.detail : "");
+        return (
+          '<div class="cert-item">' +
+            '<span class="cert-name">' + c.name + "</span>" +
+            '<span class="cert-meta">' + meta + "</span>" +
+            (c.verified ? '<span class="cert-verified">Verified</span>' : "") +
+          "</div>"
+        );
+      }).join("");
     }
   }
 
@@ -409,7 +451,7 @@
   window.switchConsoleTab = function (id, btn) { switchConsoleTab(id, btn); };
 
   function selectConsoleService(card) {
-    document.querySelectorAll(".visual-service-card").forEach(function (c) {
+    document.querySelectorAll(".service-card").forEach(function (c) {
       c.classList.toggle("is-active", c === card);
       c.setAttribute("aria-pressed", c === card ? "true" : "false");
     });
@@ -493,7 +535,7 @@
     document.querySelectorAll(".sandbox-tab").forEach(function (b) {
       b.addEventListener("click", function () { switchConsoleTab(b.getAttribute("data-console")); });
     });
-    document.querySelectorAll(".visual-service-card").forEach(function (c) {
+    document.querySelectorAll(".service-card").forEach(function (c) {
       c.addEventListener("click", function () { selectConsoleService(c); });
     });
     document.querySelectorAll(".sector-pill").forEach(function (p) {
@@ -578,7 +620,7 @@
       "URL:" + (L.portfolio || "https://mangalbuilds.github.io/portfolio/"),
       "URL;TYPE=GitHub:" + (L.github || "https://github.com/mangalbuilds"),
       "URL;TYPE=LinkedIn:" + (L.linkedin || ""),
-      "NOTE:AI & Automation Builder. AI-powered apps, automation workflows and digital products.",
+      "NOTE:AI & Automation Builder. AI tools, automation workflows and open-source n8n nodes.",
       "END:VCARD"
     ].join("\r\n");
     var blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
