@@ -185,7 +185,7 @@
     var mount = document.getElementById("automationGrid");
     if (!mount || !D.automation) return;
     var a = D.automation;
-    var lg = a.leadGuard, cb = a.cookbook, vd = a.video;
+    var lg = a.leadGuard, cb = a.cookbook, vd = a.video, le = a.leadEngine;
     mount.innerHTML =
       '<article class="auto-card auto-feature">' +
         '<div class="auto-top"><span class="auto-platform">Make.com</span>' + badge("study", "Public scenario") + "</div>" +
@@ -213,7 +213,16 @@
           "</button>" +
         "</div>" +
         '<a class="btn btn-ghost" href="' + vd.watchUrl + '" target="_blank" rel="noopener noreferrer">' + vd.cta + icon("external", 16) + "</a>" +
-      "</article>";
+      "</article>" +
+      (le
+        ? '<article class="auto-card auto-wide">' +
+          '<div class="auto-top"><span class="auto-platform">n8n workflow</span>' + badge("study", "Lead engine") + "</div>" +
+          "<h3>" + le.title + "</h3>" +
+          "<p>" + le.summary + "</p>" +
+          chips(le.tags) +
+          '<p class="auto-status">' + le.status + "</p>" +
+          "</article>"
+        : "");
   }
 
   /* ---------- render: local AI lab ---------- */

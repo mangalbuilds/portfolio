@@ -65,6 +65,14 @@
 - [x] AI_chatbots.pdf (portfolio copy): title page now solo “Mangal Soren” per owner;
       group original backed up as `AI_chatbots-group-original.pdf`. Verified 20 pages.
 
+- [x] README + website sync pass (`?v=13`): README replaced with owner-supplied text
+      (Selected Projects / Automation / npm table without download counts; certs section
+      lists Make Foundation only). Website: Johar added as featured project (10 projects,
+      5 featured; all previous projects kept), Intelligent B2B Lead Engine added as a wide
+      yellow automation card, Vance statusNote now states source code is private.
+      Site certifications unchanged (4). Verified: node --check ×4; DOM renders Johar +
+      Lead Engine + "Show all 10 projects"; CDP 390px scrollWidth == innerWidth (no overflow).
+
 ## Pending
 - [ ] Flagged date confirmations still open (Jan/Sep 2026 “Present” starts; MBA
       “Degree requirements pending”) — user to confirm/correct in a future pass.

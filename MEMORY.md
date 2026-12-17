@@ -117,7 +117,23 @@
   Group-title original preserved as `AI_chatbots-group-original.pdf` in same folder.
   Verified: 20 pages intact, extraction has Mangal only, served HTTP 200.
 
+## README + website sync (?v=13, 2026-12-17)
+- Scope chosen by user: README + website both; Johar added while keeping all existing
+  projects; website keeps 4 certifications (README cert section shows Make Foundation only).
+- README.md replaced verbatim with owner-supplied text (projects: Vance/Johar/Prex/FlowSync;
+  automation incl. Intelligent B2B Lead Engine; npm table without download numbers).
+- `data.js`: Johar featured project (public repo verified: React Native/Expo/TypeScript,
+  offline-first Santali + Ol Chiki, APK via Expo EAS, teacher/student testing pending);
+  now 10 projects / 5 featured (Reconcile, Vance, Johar, Prex, FlowSync). Vance statusNote
+  now says source code is private. `automation.leadEngine` added (HubSpot/PostgreSQL,
+  human approval, idempotency) and rendered in `script.js` as a wide yellow `.auto-wide`
+  card; CSS uses `.auto-card.auto-wide` specificity to beat the refined layer.
+- Verified this run: node --check ×4 pass; headless DOM has Johar, Lead Engine,
+  "Show all 10 projects"; CDP mobile 390px: scrollWidth == innerWidth, no overflow;
+  desktop/master screenshots checked (hero, Johar card, yellow Lead Engine card).
+- Cache-bust `?v=13`. Committed and pushed to `main` after explicit user scope approval.
+
 ## Next step
-- User reviews local preview at `http://localhost:8765/portfolio/`.
-- Only after explicit approval: commit + push/deploy.
+- ?v=13 pass pushed to `main`; confirm GitHub Pages redeploys and live site shows Johar + Lead Engine.
 - Optional later: add résumé/CV button when user provides CV; Lighthouse; prune legacy files.
+- Still open: flagged date/MBA-status confirmations (see TASKS Pending).

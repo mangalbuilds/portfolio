@@ -234,7 +234,43 @@ window.PORTFOLIO_DATA = (function () {
         ],
         learned:
           "Reliability and observability matter more than clever prompts — most failures were plumbing, not model quality.",
-        statusNote: "Live landing page at usevance.com; workflows tested in local and hosted n8n environments."
+        statusNote: "Live landing page at usevance.com; workflows tested in local and hosted n8n environments. Source code is private."
+      }
+    },
+    {
+      name: "Johar",
+      role: "Santali language learning app",
+      status: "Personal project",
+      statusType: "prototype",
+      featured: true,
+      slug: "johar",
+      tagline:
+        "An offline-first mobile app built to help people learn the Santali language.",
+      stack: ["React Native", "Expo", "TypeScript", "Expo EAS"],
+      links: [
+        { label: "Repository", href: "https://github.com/mangalbuilds/johar", type: "github" }
+      ],
+      caseStudy: {
+        problem:
+          "Santali learners need a structured, accessible way to learn the language and the Ol Chiki script on mobile.",
+        solution:
+          "An offline-first app with interactive lessons, letter tracing, audio and quizzes, plus personalised practice based on learning progress.",
+        architecture: [
+          "Interactive lessons covering spoken Santali and the Ol Chiki script.",
+          "Letter tracing, audio and quiz-based practice loops.",
+          "Offline-first storage so lessons work without a network connection.",
+          "Android APK built using Expo EAS."
+        ],
+        decisions: [
+          "Built offline-first so learning does not depend on connectivity.",
+          "Personalised practice based on individual learning progress instead of a fixed sequence only."
+        ],
+        testing: [
+          "Testing with teachers and students is pending."
+        ],
+        learned:
+          "Language learning works best when practice adapts to the learner and is available offline.",
+        statusNote: "Personal project. Public repository; Android APK built using Expo EAS. Testing with teachers and students is pending."
       }
     },
     {
@@ -516,6 +552,14 @@ window.PORTFOLIO_DATA = (function () {
 
   /* ---- Automation studio -------------------------------------- */
   var automation = {
+    leadEngine: {
+      platform: "n8n workflow",
+      title: "Intelligent B2B Lead Engine",
+      summary:
+        "An n8n workflow built around lead qualification, scoring, human approval and CRM routing.",
+      status: "Tested demo and production webhook scenarios",
+      tags: ["n8n", "HubSpot", "PostgreSQL", "Human approval", "Idempotency"]
+    },
     leadGuard: {
       platform: "Make.com",
       title: "LeadGuard — Lead Intake Automation",

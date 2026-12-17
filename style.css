@@ -1015,6 +1015,9 @@ body.nav-open .nav-panel { display: flex; }
 .automation-grid .auto-card:nth-child(1) { background: var(--red); color: #fff; }
 .automation-grid .auto-card:nth-child(2) { background: var(--ink); color: var(--bg); }
 .automation-grid .auto-card:nth-child(3) { background: var(--blue); color: #fff; }
+.automation-grid .auto-card.auto-wide { background: var(--yellow); color: #141414; grid-column: 1 / -1; min-height: auto; border-color: #D9A800; }
+.automation-grid .auto-card.auto-wide .chip { color: #141414; border-color: rgba(20, 20, 20, 0.4); }
+.automation-grid .auto-card.auto-wide p { color: rgba(20, 20, 20, 0.78); }
 .auto-top {
   display: flex;
   align-items: center;

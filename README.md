@@ -1,77 +1,137 @@
-# Mangal Soren — AI &amp; Automation Builder
+# Mangal Soren — AI & Automation Builder
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-mangalbuilds.github.io-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mangalbuilds.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mangal_Soren-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mangal-soren-1312ba31a/)
-[![GitHub](https://img.shields.io/badge/GitHub-@mangalbuilds-0B0E14?style=for-the-badge&logo=github)](https://github.com/mangalbuilds)
-[![npm](https://img.shields.io/badge/npm-@mangalbuilds-CB3837?style=for-the-badge&logo=npm)](https://www.npmjs.com/~mangalbuilds)
+[Portfolio](https://mangalbuilds.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mangal-soren-1312ba31a/) · [GitHub](https://github.com/mangalbuilds) · [npm](https://www.npmjs.com/~mangalbuilds)
 
-> **Curious by nature. Building with purpose.**
->
-> I build AI-powered applications, automation workflows and digital products.
-> With a background in business, I explore how technology can solve real-world
-> problems through hands-on building, testing and continuous learning.
+> Curious by nature. Learning by building.
 
----
+I come from a business background and enjoy using technology to solve business problems. I build AI-powered applications, automation workflows and digital products while continuously improving my technical skills.
 
-## What I work on
+## Selected Projects
 
-- **Open-source n8n nodes** — four MIT-licensed community nodes on npm
-  (WhatsApp CallMeBot, Ashby, Shiprocket, RazorpayX).
-- **Automation** — webhook-driven workflows in n8n and Make.com: lead intake,
-  validation, deduplication and routing.
-- **Products** — Vance AI, Prex, TrackKaro AI,
-  [Agentplace FlowSync](https://qzwlui9nixqp.run.agentplace.io) and some
-  experimental side projects.
-- **Local AI** — a locally hosted workspace with Ollama, Qwen, FastAPI, SQLite,
-  local embeddings and approval-gated agent workflows.
+### Vance — AI Outbound Automation
 
-## Open-source packages
+[Live website](https://usevance.com/)
 
-| Package | Version | Weekly downloads* |
-| --- | --- | --- |
-| [n8n-nodes-whatsapp-callmebot](https://www.npmjs.com/package/n8n-nodes-whatsapp-callmebot) | 1.0.7 | 195 |
-| [n8n-nodes-ashby](https://www.npmjs.com/package/n8n-nodes-ashby) | 0.1.0 | 304 |
-| [n8n-nodes-shiprocket](https://www.npmjs.com/package/n8n-nodes-shiprocket) | 0.1.0 | 368 |
-| [n8n-nodes-razorpayx](https://www.npmjs.com/package/n8n-nodes-razorpayx) | 0.1.0 | 366 |
+A done-for-you B2B outbound automation platform designed to identify buying signals, discover relevant prospects and manage outreach workflows.
 
-\* Weekly npm package downloads, not unique users or customers. Snapshot as of
-December 10, 2026. The portfolio fetches live figures from npm's public APIs and
-falls back to these values.
+- Signal-based prospect discovery
+- API integrations and workflow automation
+- Human review and duplicate protection
+- Self-hosted infrastructure
 
-## Automation & tutorials
+Status: Live and under active development. Source code is private.
 
-- **LeadGuard** (Make.com public scenario) — webhook lead intake with routers,
-  event-ID validation and Data Store deduplication.
-- **Open Automation Cookbook** — reusable n8n workflows for lead routing,
-  validation, deduplication and scheduled automation.
-- **Video tutorial** — building and shipping automation workflows.
+### Johar — Santali Language Learning App
 
-## Stack I reach for
+[Public repository](https://github.com/mangalbuilds/johar)
 
-Python (FastAPI, Pandas) · JavaScript · TypeScript (basics) · n8n · Make.com ·
-Supabase / PostgreSQL · SQLite · Ollama · local embeddings & RAG · GitHub Actions
-· Playwright · Coolify · the usual web fundamentals.
+An offline-first mobile app built to help people learn the Santali language.
 
-## Background
+- Interactive lessons, letter tracing, audio and quizzes
+- Personalised practice based on learning progress
+- React Native, Expo and TypeScript
+- Android APK built using Expo EAS
 
-- **MBA — Business Economics**, Department of Business Economics, University of
-  Delhi (2023–2025; degree requirements pending).
-- **BBA**, Birla Institute of Technology, Mesra (2018–2021, 73%).
-- Internships across finance, marketing and analytics.
+Status: Personal project. Testing with teachers and students is pending.
 
-## This repository
+### Prex — Job Discovery Platform
 
-A zero-build static portfolio — plain HTML, CSS and JavaScript, deployed on
-GitHub Pages. Content lives in `assets/js/data.js`; see [CONTENT.md](CONTENT.md)
-for how to update projects, packages and metrics.
+[Website](https://getprex.com/)
+
+A project exploring automated job discovery and AI-assisted candidate intelligence.
+
+- Job collection from multiple recruitment platforms
+- Scheduled n8n workflows
+- Supabase database and duplicate protection
+- Telegram notifications
+
+### FlowSync — AI Intake Agent
+
+[Live agent](https://qzwlui9nixqp.run.agentplace.io/)
+
+An AI-powered intake agent connected to n8n workflows through webhooks, with validation, duplicate protection and status handling.
+
+## Automation & Integrations
+
+### Intelligent B2B Lead Engine
+
+An n8n workflow built around lead qualification, scoring, human approval and CRM routing.
+
+- HubSpot and PostgreSQL integrations
+- Event validation and idempotency
+- Human approval and failure recovery
+- Tested demo and production webhook scenarios
+
+### LeadGuard — Make.com
+
+A reusable lead intake workflow built with webhook validation, routers, event-ID checks and Data Store deduplication.
+
+### Open Automation Cookbook
+
+[Public repository](https://github.com/mangalbuilds/automation-cookbook)
+
+A collection of reusable automation workflows covering lead routing, validation, deduplication and scheduled tasks.
+
+## Open-Source Contributions
+
+I've built and published four n8n community nodes on npm.
+
+| Package | Integration |
+|---|---|
+| [n8n-nodes-whatsapp-callmebot](https://www.npmjs.com/package/n8n-nodes-whatsapp-callmebot) | WhatsApp notifications |
+| [n8n-nodes-ashby](https://www.npmjs.com/package/n8n-nodes-ashby) | Recruitment and ATS |
+| [n8n-nodes-shiprocket](https://www.npmjs.com/package/n8n-nodes-shiprocket) | E-commerce logistics |
+| [n8n-nodes-razorpayx](https://www.npmjs.com/package/n8n-nodes-razorpayx) | Payouts and business payments |
+
+Package download statistics are available on my portfolio and npm profile.
+
+## My AI Workspace & Development Workflow
+
+I've set up my own AI-powered development workflow using OpenCode. I previously used Antigravity and continue to explore different AI development tools.
+
+I also built a separate local AI workspace using Ollama, Qwen, FastAPI, SQLite and React.
+
+My areas of experimentation include:
+
+- Local LLMs and embeddings
+- Retrieval-augmented generation (RAG)
+- Tool calling and workflow orchestration
+- Approval-based actions
+- Testing and debugging AI systems
+
+## Tools & Technologies
+
+- **Automation:** n8n, Make.com, webhooks, REST APIs
+- **Development:** Python, JavaScript, TypeScript, React, React Native, FastAPI
+- **Databases:** Supabase, PostgreSQL, SQLite
+- **AI:** LLM APIs, Ollama, RAG, embeddings
+- **Infrastructure:** Git, GitHub Actions, Coolify, VPS, Expo EAS
+- **AI development tools:** OpenCode, Antigravity
+
+I'm actively improving my programming fundamentals, debugging skills and understanding of reliable system design.
+
+## Certifications
+
+- Make Foundation Certification — December 2026
+
+## Education
+
+- MBA — Business Economics, University of Delhi (2023–2025; degree requirements pending)
+- BBA — Birla Institute of Technology, Mesra (2018–2021, 73%)
+
+## About This Repository
+
+This repository contains my personal portfolio, built with HTML, CSS and JavaScript and deployed using GitHub Pages.
+
+Portfolio content is maintained in `assets/js/data.js`. See [CONTENT.md](https://github.com/mangalbuilds/portfolio/blob/main/CONTENT.md) for details.
 
 ## Contact
 
-- Portfolio: [mangalbuilds.github.io/portfolio](https://mangalbuilds.github.io/portfolio/)
 - Email: [mangal@usevance.com](mailto:mangal@usevance.com)
-- LinkedIn: [@mangal-soren](https://www.linkedin.com/in/mangal-soren-1312ba31a/)
-- GitHub: [@mangalbuilds](https://github.com/mangalbuilds)
+- LinkedIn: [Mangal Soren](https://www.linkedin.com/in/mangal-soren-1312ba31a/)
 - X: [@Mangal977](https://x.com/Mangal977)
 - Location: Jamshedpur, India
 
-> Building systems that do the work, stay observable, and earn their place.
+---
+
+Learn by building. Improve through mistakes. Share what you learn.
