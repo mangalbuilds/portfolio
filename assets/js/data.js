@@ -144,23 +144,68 @@ window.PORTFOLIO_DATA = (function () {
   /* ---- Featured projects -------------------------------------- */
   var projects = [
     {
+      name: "Vance AI",
+      role: "Product & GTM intent outbound engine",
+      status: "Live product · outbound kill-switch safe",
+      statusType: "live",
+      featured: true,
+      lead: true,
+      slug: "vance",
+      preview: "assets/img/projects/vance-architecture.webp",
+      previewAlt: "Vance AI workflow diagram showing live buying signals routed into Review Desk.",
+      previewLabel: "System architecture",
+      previewPosition: "center",
+      tagline:
+        "Event-first B2B intent discovery, domain MX verification and human-gated Outbox Review Desk — built on FastAPI, SQLite, Supabase auth and n8n.",
+      stack: ["Python", "FastAPI", "SQLite", "Supabase", "n8n", "Playwright"],
+      links: [
+        { label: "usevance.com", href: "https://usevance.com/", type: "external" },
+        { label: "Workflows repo", href: "https://github.com/mangalbuilds/gtm-n8n-agentic-engine", type: "github" }
+      ],
+      caseStudy: {
+        problem:
+          "Generic cold outbound burns primary domains and relies on static contact lists instead of verifiable buying events.",
+        solution:
+          "Built an event-first discovery pipeline (ATS job boards, dated company signals and Cloudflare DoH MX verification) paired with a human-gated Outbox Review Desk and a fail-closed OUTBOUND_ENABLED=false kill switch.",
+        architecture: [
+          "FastAPI + SQLite modular monolith with strict workspace isolation and lifetime free-quota enforcement.",
+          "Supabase authentication supporting both ES256 (JWKS) and HS256 JWT verification.",
+          "Event-first Serper + Gemini discovery with strict domain-identity matching and honest empty-result handling.",
+          "n8n webhook workflows for inbound lead routing and Telegram/WhatsApp alerts."
+        ],
+        decisions: [
+          "Kept outbound sending behind an explicit human Review Desk approval gate and OUTBOUND_ENABLED kill switch.",
+          "Separated staging and production Supabase projects, SQLite volumes and sandbox payment keys.",
+          "Rejected missing-MX and mismatched domains rather than weakening evidence checks to inflate lead counts."
+        ],
+        testing: [
+          "60-test pre-deployment regression gate (security, execution safety, ES256 JWKS auth, quota persistence and Playwright UI).",
+          "Verified in staging and production smoke checks with OUTBOUND_ENABLED=false.",
+          "Known limit: live discovery yield depends on external search/LLM provider availability and returns empty results when evidence is insufficient."
+        ],
+        learned:
+          "Commercial intelligence requires strict observability, provenance and fail-closed safety gates — not just prompt engineering.",
+        statusNote: "Live product at usevance.com (outbound dispatch gated by OUTBOUND_ENABLED=false; source code is private; n8n workflows on GitHub)."
+      }
+    },
+    {
       name: "Reconcile",
       slug: "reconcile",
-      role: "MCP action safety kit",
+      role: "MCP action safety prototype (48h hackathon)",
       origin: {
         text: "Built for Agent Stack 48 (LabLab) · 48h · Dec 2026",
         href: "https://lablab.build/ai-hackathons/agent-stack-48-ai-agents-hackathon"
       },
-      status: "Live demo · simulated providers",
+      status: "48h hackathon prototype · simulated providers",
       statusType: "prototype",
       featured: true,
-      lead: true,
+      lead: false,
       preview: "assets/img/projects/reconcile-dashboard.webp",
       previewAlt: "Reconcile demo dashboard showing a recorded, dispatched, verified and decided action.",
-      previewLabel: "Demo dashboard",
+      previewLabel: "Hackathon prototype",
       previewPosition: "center 45%",
       tagline:
-        "A tool for AI agents that records intent before tool calls, checks provider evidence, and does not retry when the outcome is unknown.",
+        "48-hour hackathon prototype for AI agents that records intent before tool calls, checks simulated provider evidence, and escalates unknown outcomes instead of blindly retrying.",
       stack: ["MCP", "Python", "FastAPI", "SQLite", "Pytest", "MCP SDK 2.3.0"],
       links: [
         { label: "reconcile.vancegrowth.pro", href: "https://reconcile.vancegrowth.pro", type: "external" },
@@ -170,7 +215,7 @@ window.PORTFOLIO_DATA = (function () {
         problem:
           "MCP tool calls can fail after an action is dispatched but before the agent receives a response. A blind retry can duplicate a payment, notification or ticket.",
         solution:
-          "Reconcile persists intent before dispatch, checks provider evidence when available, and resolves each action as CONFIRMED, FAILED or UNKNOWN. Unknown outcomes are escalated to a human review queue instead of being retried.",
+          "Reconcile persists intent before dispatch, checks simulated provider evidence when available, and resolves each action as CONFIRMED, FAILED or UNKNOWN. Unknown outcomes are escalated to a human review queue instead of being retried.",
         architecture: [
           "Intent is persisted with a deterministic action record before any provider call.",
           "Provider adapters return uniform evidence for the simulated payment and notification services.",
@@ -190,87 +235,7 @@ window.PORTFOLIO_DATA = (function () {
         learned:
           "Reliable agents need an uncertainty policy, not a better retry loop.",
         statusNote:
-          "Live demo and local MCP server. Payment and notification providers are simulated; no real money or messages are sent. MIT licensed."
-      }
-    },
-    {
-      name: "Vance AI",
-      role: "Outbound research & lead routing",
-      status: "Live product",
-      statusType: "live",
-      featured: true,
-      slug: "vance",
-      preview: "assets/img/projects/vance-architecture.webp",
-      previewAlt: "Vance AI workflow diagram showing live buying signals routed into booked meetings.",
-      previewLabel: "Workflow map",
-      previewPosition: "center",
-      tagline:
-        "Webhook-driven automation that researches prospect accounts and routes inbound leads to messaging channels.",
-      stack: ["n8n", "Webhooks", "Search APIs", "LLM prompts", "Supabase", "Playwright"],
-      links: [
-        { label: "usevance.com", href: "https://usevance.com/", type: "external" },
-        { label: "Workflows repo", href: "https://github.com/mangalbuilds/gtm-n8n-agentic-engine", type: "github" }
-      ],
-      caseStudy: {
-        problem:
-          "Manual prospect research and slow inbound lead handling consumed time that should go into the product.",
-        solution:
-          "Built n8n workflows that collect account data from search APIs, format contact details and draft outreach with LLM prompts, plus inbound webhook routing to Telegram and WhatsApp.",
-        architecture: [
-          "Inbound webhooks parsed and validated before routing.",
-          "Search and LLM steps enrich and draft outreach content.",
-          "Leads logged to Supabase / Google Sheets for structured tracking.",
-          "Dual-environment Playwright suites (local / prod) for UI, routing and uptime checks."
-        ],
-        decisions: [
-          "Kept a human in the loop for outbound drafts instead of fully automatic sending.",
-          "Separated local and production environments so tests never touch live data.",
-          "Favoured observable, logged steps over opaque one-shot prompts."
-        ],
-        testing: [
-          "Dual-environment Playwright regression runs with HTML audit reports.",
-          "Verified webhook parsing, Nginx routing and live SSL uptime.",
-          "Tested edge cases around API error states and missing fields."
-        ],
-        learned:
-          "Reliability and observability matter more than clever prompts — most failures were plumbing, not model quality.",
-        statusNote: "Live landing page at usevance.com; workflows tested in local and hosted n8n environments. Source code is private."
-      }
-    },
-    {
-      name: "Johar",
-      role: "Santali language learning app",
-      status: "Personal project",
-      statusType: "prototype",
-      featured: true,
-      slug: "johar",
-      tagline:
-        "An offline-first mobile app built to help people learn the Santali language.",
-      stack: ["React Native", "Expo", "TypeScript", "Expo EAS"],
-      links: [
-        { label: "Repository", href: "https://github.com/mangalbuilds/johar", type: "github" }
-      ],
-      caseStudy: {
-        problem:
-          "Santali learners need a structured, accessible way to learn the language and the Ol Chiki script on mobile.",
-        solution:
-          "An offline-first app with interactive lessons, letter tracing, audio and quizzes, plus personalised practice based on learning progress.",
-        architecture: [
-          "Interactive lessons covering spoken Santali and the Ol Chiki script.",
-          "Letter tracing, audio and quiz-based practice loops.",
-          "Offline-first storage so lessons work without a network connection.",
-          "Android APK built using Expo EAS."
-        ],
-        decisions: [
-          "Built offline-first so learning does not depend on connectivity.",
-          "Personalised practice based on individual learning progress instead of a fixed sequence only."
-        ],
-        testing: [
-          "Testing with teachers and students is pending."
-        ],
-        learned:
-          "Language learning works best when practice adapts to the learner and is available offline.",
-        statusNote: "Personal project. Public repository; Android APK built using Expo EAS. Testing with teachers and students is pending."
+          "48-hour hackathon prototype with live demo and local MCP server. Payment and notification providers are simulated; not a commercial product. MIT licensed."
       }
     },
     {
@@ -315,6 +280,42 @@ window.PORTFOLIO_DATA = (function () {
         learned:
           "Data quality, not volume, decides whether an automation is actually useful.",
         statusNote: "Web interface live at getprex.com; workflows stored on GitHub."
+      }
+    },
+    {
+      name: "Johar",
+      role: "Santali language learning app",
+      status: "Personal project",
+      statusType: "prototype",
+      featured: true,
+      slug: "johar",
+      tagline:
+        "An offline-first mobile app built to help people learn the Santali language.",
+      stack: ["React Native", "Expo", "TypeScript", "Expo EAS"],
+      links: [
+        { label: "Repository", href: "https://github.com/mangalbuilds/johar", type: "github" }
+      ],
+      caseStudy: {
+        problem:
+          "Santali learners need a structured, accessible way to learn the language and the Ol Chiki script on mobile.",
+        solution:
+          "An offline-first app with interactive lessons, letter tracing, audio and quizzes, plus personalised practice based on learning progress.",
+        architecture: [
+          "Interactive lessons covering spoken Santali and the Ol Chiki script.",
+          "Letter tracing, audio and quiz-based practice loops.",
+          "Offline-first storage so lessons work without a network connection.",
+          "Android APK built using Expo EAS."
+        ],
+        decisions: [
+          "Built offline-first so learning does not depend on connectivity.",
+          "Personalised practice based on individual learning progress instead of a fixed sequence only."
+        ],
+        testing: [
+          "Testing with teachers and students is pending."
+        ],
+        learned:
+          "Language learning works best when practice adapts to the learner and is available offline.",
+        statusNote: "Personal project. Public repository; Android APK built using Expo EAS. Testing with teachers and students is pending."
       }
     },
     {
