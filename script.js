@@ -356,6 +356,9 @@
           '<div class="cert-item">' +
             '<span class="cert-name">' + c.name + "</span>" +
             '<span class="cert-meta">' + meta + "</span>" +
+            (c.href
+              ? '<a class="cert-link" href="' + c.href + '" target="_blank" rel="noopener noreferrer">View certificate</a>'
+              : "") +
             (c.verified ? '<span class="cert-verified">Verified</span>' : "") +
           "</div>"
         );

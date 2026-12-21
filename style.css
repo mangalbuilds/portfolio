@@ -2817,6 +2817,15 @@ body { background: var(--bg); }
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
+.cert-link {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
+  color: var(--dim);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.cert-link:hover { color: var(--green); }
 
 .site-footer {
   background: var(--surface);
