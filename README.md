@@ -125,7 +125,7 @@ I'm actively improving my programming fundamentals, debugging skills and underst
 
 ## Certifications
 
-- Make Academy Foundation path — in progress (certification not yet earned)
+- [Make Foundation Certification](https://www.credly.com/badges/d010b69f-2b81-4a28-b75b-76dbee825e6b/public_url) — December 2026
 
 ## Education
 

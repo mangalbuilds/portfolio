@@ -825,7 +825,7 @@ window.PORTFOLIO_DATA = (function () {
   ];
 
   var certifications = [
-    { name: "Make Foundation", issuer: "Make", detail: "In progress — not yet certified", verified: false },
+    { name: "Make Foundation", issuer: "Make", detail: "Issued Dec 2026", verified: true, href: "https://www.credly.com/badges/d010b69f-2b81-4a28-b75b-76dbee825e6b/public_url" },
     { name: "IBM Data Analytics", issuer: "IBM", detail: "Certificate", verified: false },
     { name: "Google Digital Marketing", issuer: "Google", detail: "Certificate", verified: false },
     { name: "CFI Business Intelligence", issuer: "CFI", detail: "Certificate", verified: false }
