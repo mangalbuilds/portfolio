@@ -8,6 +8,19 @@ I come from a business background and enjoy using technology to solve business p
 
 ## Selected Projects
 
+### ContextLock — Approval Integrity for Jira
+
+[Demo video](https://www.youtube.com/watch?v=7Cd_-ihFrLo) · [Devpost project](https://devpost.com/software/contextlock-nh417e) · [Public repository](https://github.com/mangalbuilds/contextlock)
+
+An Atlassian Forge app (Jira + Confluence) submitted to **Codegeist 2026** (Apps for Business Teams). Approve evidence once in Jira; if the linked Confluence page changes later, the approval automatically goes stale until a human re-approves — and a workflow validator blocks the transition in company-managed projects.
+
+- SHA-256 fingerprinting of Confluence page bodies (deterministic, no LLM)
+- Check-on-access: panel load, refresh, and gated transitions — no polling
+- Read-only scopes by design; never edits or moves issues
+- Verified live end to end (approve → stale → re-approve → transition allowed)
+
+Status: Submitted to Codegeist 2026; deployed to production. Source code public.
+
 ### Vance — AI Outbound Automation
 
 [Live website](https://usevance.com/)
@@ -102,7 +115,7 @@ My areas of experimentation include:
 ## Tools & Technologies
 
 - **Automation:** n8n, Make.com, webhooks, REST APIs
-- **Development:** Python, JavaScript, TypeScript, React, React Native, FastAPI
+- **Development:** Python, JavaScript, TypeScript, React, React Native, FastAPI, Atlassian Forge
 - **Databases:** Supabase, PostgreSQL, SQLite
 - **AI:** LLM APIs, Ollama, RAG, embeddings
 - **Infrastructure:** Git, GitHub Actions, Coolify, VPS, Expo EAS

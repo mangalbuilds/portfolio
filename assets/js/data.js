@@ -239,6 +239,58 @@ window.PORTFOLIO_DATA = (function () {
       }
     },
     {
+      name: "ContextLock",
+      slug: "contextlock",
+      role: "Approval integrity for Jira reviews (Codegeist 2026)",
+      origin: {
+        text: "Built for Codegeist 2026 · Atlassian Forge · Dec 2026",
+        href: "https://devpost.com/software/contextlock-nh417e"
+      },
+      status: "Codegeist 2026 submission · deployed to production",
+      statusType: "prototype",
+      featured: true,
+      lead: false,
+      preview: "assets/img/projects/contextlock-blocked.webp",
+      previewAlt: "ContextLock blocked-transition screenshot: Jira rejects moving a stale ticket and names the changed Confluence page.",
+      previewLabel: "Hackathon submission",
+      previewPosition: "center",
+      tagline:
+        "Approvals that check themselves: when evidence changes, ContextLock flags it stale and blocks the transition until a human re-approves.",
+      stack: ["Atlassian Forge", "JavaScript", "Node.js", "UI Kit", "Forge Resolvers", "Forge KVS", "SHA-256"],
+      links: [
+        { label: "Demo video", href: "https://www.youtube.com/watch?v=7Cd_-ihFrLo", type: "external" },
+        { label: "Devpost project", href: "https://devpost.com/software/contextlock-nh417e", type: "external" },
+        { label: "Repository", href: "https://github.com/mangalbuilds/contextlock", type: "github" }
+      ],
+      caseStudy: {
+        problem:
+          "Jira approvals are point-in-time decisions backed by living Confluence evidence. When the page changes after approval, the issue still reads approved and work proceeds on evidence nobody re-checked.",
+        solution:
+          "ContextLock snapshots linked Confluence evidence (page version, title, SHA-256 fingerprint) on approval, re-checks it on panel load, refresh, and gated transitions, and flips the approval to STALE when the fingerprint no longer matches — until a human re-approves. A workflow validator blocks the transition while evidence is stale.",
+        architecture: [
+          "Jira panel via jira:issueContext (UI Kit) calling Forge resolvers through the bridge.",
+          "Resolvers read Confluence page bodies (REST v2, storage format) via @forge/api under the read:page:confluence scope.",
+          "Deterministic core: SHA-256 fingerprint comparison deciding VALID / STALE / MISSING / ERROR — no LLM, no polling.",
+          "Forge KVS stores per-issue evidence index and approved snapshots; jira:workflowValidator gates transitions synchronously.",
+          "Read-only scopes only (storage:app, read:jira-work, read:page:confluence); the app never edits issues or pages."
+        ],
+        decisions: [
+          "Check-on-access instead of polling or triggers: evaluation on panel load, refresh, and gated transitions — stated honestly in the UI and docs.",
+          "Hash-based decisions: any body change goes stale (even cosmetic edits); a version bump with identical body stays valid.",
+          "Enforcement only where Jira supports it: workflow validators exist in company-managed projects; the panel is advisory elsewhere."
+        ],
+        testing: [
+          "Verified live end to end on a demo site: approve → VALID, edit page → STALE, re-approve → VALID.",
+          "Workflow validator verified on a company-managed board: stale drag blocked with a page-naming message, allowed after re-approval.",
+          "18/18 unit tests pass; forge lint clean; production install link generated for judges (fresh-site install not yet tested)."
+        ],
+        learned:
+          "Integrity checks are a deterministic comparison problem, not an LLM problem — fingerprint, compare, and block with a clear reason.",
+        statusNote:
+          "Submitted to Codegeist 2026 (Apps for Business Teams). Deployed to production (v2.0.0); source code public on GitHub. Approval-integrity aid, not a security guarantee."
+      }
+    },
+    {
       name: "Prex",
       role: "Startup job discovery",
       status: "Live web app",
