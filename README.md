@@ -125,7 +125,7 @@ I'm actively improving my programming fundamentals, debugging skills and underst
 
 ## Certifications
 
-- Make Foundation Certification — December 2026
+- Make Academy Foundation path — in progress (certification not yet earned)
 
 ## Education
 

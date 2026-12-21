@@ -825,7 +825,7 @@ window.PORTFOLIO_DATA = (function () {
   ];
 
   var certifications = [
-    { name: "Make Foundation", issuer: "Make", detail: "Issued Dec 2026", verified: true },
+    { name: "Make Foundation", issuer: "Make", detail: "In progress — not yet certified", verified: false },
     { name: "IBM Data Analytics", issuer: "IBM", detail: "Certificate", verified: false },
     { name: "Google Digital Marketing", issuer: "Google", detail: "Certificate", verified: false },
     { name: "CFI Business Intelligence", issuer: "CFI", detail: "Certificate", verified: false }
