@@ -623,7 +623,9 @@ window.PORTFOLIO_DATA = (function () {
       tags: ["Webhook", "Router", "Data Store", "Validation", "HTTP response"],
       href:
         "https://eu1.make.com/public/shared-scenario/qsiCksKKZJ7/lead-guard-lead-intake-automation",
-      cta: "Open public scenario"
+      cta: "Open public scenario",
+      certHref: "assets/documents/make-foundation-certificate.pdf",
+      certCta: "Make Foundation certificate"
     },
     cookbook: {
       platform: "Open source",

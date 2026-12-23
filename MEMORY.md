@@ -133,6 +133,7 @@
   desktop/master screenshots checked (hero, Johar card, yellow Lead Engine card).
 - Cache-bust `?v=13`. Committed and pushed to `main` after explicit user scope approval.
 
+- LeadGuard (Automation) card now also has a visible "Make Foundation certificate" button next to "Open public scenario" (data.js `leadGuard.certHref/certCta`, rendered in `.auto-actions` flex row in script.js; CSS appended). Cache-bust style `?v=16`, data `?v=19`, script `?v=15` — makes the Make cert change visible in Automation UI, not only Background.
 - Make Foundation certificate PDF (164 KB, `03_Job_Hunt/MakeCertificateDefault20261221-20-mfp3xg.pdf`) hosted as-is at `assets/documents/make-foundation-certificate.pdf`; cert entry now links there (was Credly badge URL) and detail updated to "Issued Dec 10, 2026". Cache-bust data.js `?v=18`. User will hyperlink CV manually using the live portfolio URL. Verified locally: node-check OK, cert PDF HTTP 200.
 
 ## Agent Stack 48 certificate (?v=17 data.js, 2026-12-23, pushed)

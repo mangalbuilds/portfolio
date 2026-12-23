@@ -2928,3 +2928,5 @@ body { background: var(--bg); }
   .cert-verified { margin-left: auto; }
   .footer-actions .btn { width: 100%; }
 }
+
+.auto-actions { display: flex; gap: 10px; flex-wrap: wrap; }

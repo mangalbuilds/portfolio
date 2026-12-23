@@ -193,7 +193,9 @@
         "<p>" + lg.summary + "</p>" +
         chips(lg.tags) +
         '<p class="auto-status">' + lg.status + "</p>" +
-        '<a class="btn btn-ghost" href="' + lg.href + '" target="_blank" rel="noopener noreferrer">' + lg.cta + icon("external", 16) + "</a>" +
+        '<div class="auto-actions"><a class="btn btn-ghost" href="' + lg.href + '" target="_blank" rel="noopener noreferrer">' + lg.cta + icon("external", 16) + "</a>" +
+        (lg.certHref ? '<a class="btn btn-ghost" href="' + lg.certHref + '" target="_blank" rel="noopener noreferrer">' + lg.certCta + icon("external", 16) + "</a>" : "") +
+        "</div>" +
       "</article>" +
       '<article class="auto-card">' +
         '<div class="auto-top"><span class="auto-platform">Open source</span>' + badge("live", "GitHub") + "</div>" +
