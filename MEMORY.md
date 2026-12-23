@@ -133,7 +133,14 @@
   desktop/master screenshots checked (hero, Johar card, yellow Lead Engine card).
 - Cache-bust `?v=13`. Committed and pushed to `main` after explicit user scope approval.
 
+## Agent Stack 48 certificate (?v=17 data.js, 2026-12-23, pushed)
+- Original cert PDF (LabLab-MCP, 8.7 MB) compressed to 299 KB at `assets/documents/agent-stack-48-certificate.pdf` (200dpi JPEG rebuild, same page size).
+- `data.js`: Reconcile card gets "Certificate" link; certifications now 5 — Agent Stack 48 (LabLab/NativelyAI, Dec 11–13 2026, verified) first with `href`. Uses remote `View certificate` cert-link support (fa09825, Make Credly) — no script/style change. Cache-bust data.js `?v=17` (remote also brought ContextLock project + Make Credly cert; rebased onto origin/main bdc22b7).
+- CV: hyperlink added over "Agent Stack 48 Hackathon, Dec 2026" in both current CV PDFs + `| Certificate` hyperlink in `Mangal_Soren_CV_AI_Automation_Orchestration.docx`, pointing to the live portfolio URL — works only after this portfolio pass is pushed/deployed. Backups `*.bak-pre-cert-link` kept.
+- Verified: `node --check` ×4 OK; local server index 200, cert PDF 200 (298,944 bytes). Pushed 2026-12-23 after explicit user approval.
+
 ## Next step
 - ?v=13 pass pushed to `main`; confirm GitHub Pages redeploys and live site shows Johar + Lead Engine.
+- Agent Stack 48 cert pass pushed; confirm Pages redeploy, then CV certificate hyperlink is live.
 - Optional later: add résumé/CV button when user provides CV; Lighthouse; prune legacy files.
 - Still open: flagged date/MBA-status confirmations (see TASKS Pending).

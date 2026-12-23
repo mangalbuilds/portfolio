@@ -209,7 +209,8 @@ window.PORTFOLIO_DATA = (function () {
       stack: ["MCP", "Python", "FastAPI", "SQLite", "Pytest", "MCP SDK 2.3.0"],
       links: [
         { label: "reconcile.vancegrowth.pro", href: "https://reconcile.vancegrowth.pro", type: "external" },
-        { label: "Repository", href: "https://github.com/mangalbuilds/reconcile", type: "github" }
+        { label: "Repository", href: "https://github.com/mangalbuilds/reconcile", type: "github" },
+        { label: "Certificate", href: "assets/documents/agent-stack-48-certificate.pdf", type: "external" }
       ],
       caseStudy: {
         problem:
@@ -825,6 +826,7 @@ window.PORTFOLIO_DATA = (function () {
   ];
 
   var certifications = [
+    { name: "Agent Stack 48 — AI Agents & Tools Hackathon", issuer: "LabLab (NativelyAI)", detail: "Dec 11–13, 2026", verified: true, href: "assets/documents/agent-stack-48-certificate.pdf" },
     { name: "Make Foundation", issuer: "Make", detail: "Issued Dec 2026", verified: true, href: "https://www.credly.com/badges/d010b69f-2b81-4a28-b75b-76dbee825e6b/public_url" },
     { name: "IBM Data Analytics", issuer: "IBM", detail: "Certificate", verified: false },
     { name: "Google Digital Marketing", issuer: "Google", detail: "Certificate", verified: false },
