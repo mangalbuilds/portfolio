@@ -133,6 +133,8 @@
   desktop/master screenshots checked (hero, Johar card, yellow Lead Engine card).
 - Cache-bust `?v=13`. Committed and pushed to `main` after explicit user scope approval.
 
+- Make Foundation certificate PDF (164 KB, `03_Job_Hunt/MakeCertificateDefault20261221-20-mfp3xg.pdf`) hosted as-is at `assets/documents/make-foundation-certificate.pdf`; cert entry now links there (was Credly badge URL) and detail updated to "Issued Dec 10, 2026". Cache-bust data.js `?v=18`. User will hyperlink CV manually using the live portfolio URL. Verified locally: node-check OK, cert PDF HTTP 200.
+
 ## Agent Stack 48 certificate (?v=17 data.js, 2026-12-23, pushed)
 - Original cert PDF (LabLab-MCP, 8.7 MB) compressed to 299 KB at `assets/documents/agent-stack-48-certificate.pdf` (200dpi JPEG rebuild, same page size).
 - `data.js`: Reconcile card gets "Certificate" link; certifications now 5 — Agent Stack 48 (LabLab/NativelyAI, Dec 11–13 2026, verified) first with `href`. Uses remote `View certificate` cert-link support (fa09825, Make Credly) — no script/style change. Cache-bust data.js `?v=17` (remote also brought ContextLock project + Make Credly cert; rebased onto origin/main bdc22b7).
